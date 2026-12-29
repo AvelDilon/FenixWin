@@ -1,0 +1,26 @@
+# SYNTHETIC TEST FIXTURE, NOT VEHICLE DATA
+time_ms,rx_high,phase
+0,1,reply_1
+400,0,reply_1
+900,1,reply_1
+1400,0,reply_1
+1900,1,reply_1
+2400,0,reply_1
+2900,1,reply_1
+3400,0,reply_1
+3900,1,reply_1
+6900,1,reply_1
+6900,0,reply_1
+7400,1,reply_1
+7900,0,reply_1
+8400,1,reply_1
+8900,0,reply_1
+9400,1,reply_1
+9900,0,reply_1
+10400,1,reply_1
+13400,1,reply_1
+13400,0,reply_1
+13900,1,reply_1
+14400,0,reply_1
+14900,1,reply_1
+17900,1,reply_1

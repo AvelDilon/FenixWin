@@ -1,0 +1,38 @@
+FTDI CDM / D2XX — комплект для личного диагностического ноутбука
+Проверка: 07.12.2026. Пакет2.12.36.20; DLL FileVersion3.2.21.1.
+
+Производитель:
+https://ftdichip.com/drivers/d2xx-drivers/
+Прямые ссылки производителя на эту версию:
+https://ftdichip.com/wp-content/uploads/2025/03/CDM2123620_Setup.zip
+https://ftdichip.com/wp-content/uploads/2025/03/CDM-v2.12.36.20-WHQL-Certified.zip
+Оба запроса вернули403. Получено с зеркала производителя оборудования REDZ:
+https://redz-sc.com/en/support/driver
+https://redz-sc.com/download/ftdi/CDM2123620_Setup.zip
+https://redz-sc.com/download/ftdi/CDM-v2.12.36.20-WHQL-Certified.zip
+
+SHA256 ZIP совпали с опубликованными REDZ и OEMDrivers:
+CDM2123620_Setup.zip
+e412945bb98f96b3296a89a549e6b617129e5481e0be2fe5410247857c507796
+CDM-v2.12.36.20-WHQL-Certified.zip
+e8ebf401d06994183694d78e5855ed5ab026bdfa8c3d4e4ccde09ec238a0eaf1
+Контрольные суммы всех ZIP-записей также проверены.
+
+Get-AuthenticodeSignature на текущем компьютере:
+CDM2123620_Setup.exe: Valid, Future Technology Devices International Ltd.
+amd64/FTD2XX64.dll: Valid, Microsoft Windows Hardware Compatibility Publisher.
+ftdibus.cat, ftdiport.cat: Valid, Microsoft Windows Hardware Compatibility Publisher.
+DLL рядом с Fenix52.exe скопирована из amd64/FTD2XX64.dll и переименована
+в ftd2xx.dll. Байты и цифровая подпись не изменены.
+SHA256 DLL: 52260f7751fbc545573ca29e4c27bfe005a97a98e9a7e5c28b77735568d6c5d5
+
+В папке drivers сохранены оригинальный ZIP драйвера с INF/CAT/лицензией,
+исходный установщик и ftd2xx.h с уведомлением об авторских правах и лицензией.
+Copyright (c) Future Technology Devices International Limited.
+Драйвер предназначен для продуктов с настоящими компонентами FTDI.
+
+Проверка приложения x64:
+DLL загрузилась в64-битный процесс; FT_GetLibraryVersion вернул FT_OK и0x00030221.
+FT_CreateDeviceInfoList вернул FT_OK, число устройств0.
+Не вызывались FT_Open/FT_OpenEx в этой проверке; установщик не запускался.
+Это не испытание кабеля, линий или автомобиля.

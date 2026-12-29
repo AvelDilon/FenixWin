@@ -1,0 +1,5678 @@
+{
+  "schema_version": 1,
+  "id": "Volvo-B5252S-Fenix52-92",
+  "revision": "1.0.11",
+  "updated_on": "2026-12-11",
+  "display_name": "B5252S · параметры",
+  "frame_length": 92,
+  "indexing": "zero_based_payload",
+  "rom": {
+    "image": "S103955407B",
+    "sha256": "94d9e2899ca48e542d9d8f19f3d96a49c7156ba2945320f67c02bb6d89d982f5",
+    "exact_vehicle_match_verified": false
+  },
+  "units_revision": "B5252S-units-3",
+  "sources": {
+    "rom-map": {
+      "path": "Источники/Fenix52-протокол/ROM-search-2026-12-08/analysis/live-parameter-profile.json"
+    },
+    "deep-fields": {
+      "path": "Источники/Fenix52-протокол/ROM-search-2026-12-08/analysis/deep-2026-12-09/evidence.json"
+    },
+    "units": {
+      "path": "Источники/Fenix52-протокол/ROM-search-2026-12-08/analysis/scale-hypotheses-2026-12-09/hypotheses.json"
+    },
+    "control-groups": {
+      "path": "Источники/Fenix52-протокол/ROM-search-2026-12-08/analysis/control-groups-2026-12-09/evidence.json",
+      "sha256": "54bf14566241e0a3391011f64b571998a2cbc7d9dbb014fbe6508ad37ae092d4"
+    },
+    "vehicle-session": {
+      "session": "52388b5a",
+      "frames": 943,
+      "sha256": "1989d9be47b24c8b744a651a70ef85868f966991921f05b0a80b9b8492c120ae"
+    },
+    "control-low-bytes": {
+      "path": "Источники/Fenix52-протокол/ROM-search-2026-12-08/analysis/control-low-bytes-2026-12-09/evidence.json",
+      "sha256": "e67478ecf3170e6848c318e8b1c5b30f58f0a08418167147e2b62df2f93de21a"
+    },
+    "road-speed-confirmation": {
+      "session": "044831b4",
+      "path": "Источники/Диагностика/2026-12-11-движение-044831b4/Разбор.txt",
+      "recorded_on": "2026-12-11",
+      "basis": "b39 range0–52; user reported maximum about50km/h on speedometer and explicitly confirmed speed scale. No GPS reference."
+    },
+    "fan-fields": {
+      "path": "Источники/Fenix52-протокол/ROM-search-2026-12-08/analysis/fan-fields-2026-12-11/evidence.json",
+      "sha256": "fe017264a727279792554f9f7238fc86b171a250dcd50eda80dab17933d6589b",
+      "session": "044831b4",
+      "roms": [
+        "S103955407B",
+        "S103955412C"
+      ]
+    },
+    "engine-states": {
+      "path": "Источники/Fenix52-протокол/ROM-search-2026-12-08/analysis/engine-states-2026-12-11/evidence.json",
+      "sha256": "225f07ec1e0c12ea4a09a5c423c91728cb9c6305f1e3f4c88fb4a81d0a1b920a",
+      "session": "044831b4",
+      "roms": [
+        "S103955407B",
+        "S103955412C"
+      ]
+    },
+    "lambda-states": {
+      "path": "Источники/Fenix52-протокол/ROM-search-2026-12-08/analysis/lambda-states-2026-12-11/evidence.json",
+      "sha256": "3adbdc6648ccf93acf8324a333e1e86da6084f57e3597ec895bb70355f7e52ca",
+      "sessions": [
+        "044831b4",
+        "52388b5a"
+      ],
+      "roms": [
+        "S103955407B",
+        "S103955412C"
+      ]
+    },
+    "knock-ignition": {
+      "path": "Источники/Fenix52-протокол/ROM-search-2026-12-08/analysis/knock-ignition-2026-12-11/evidence.json",
+      "sha256": "fc91acdef65d5c0d7e56dc1665de2cc4e7af96225b986bc51e9d3945460be57c",
+      "sessions": [
+        "044831b4",
+        "52388b5a"
+      ],
+      "roms": [
+        "S103955407B",
+        "S103955412C"
+      ]
+    },
+    "idle-control": {
+      "path": "Источники/Fenix52-протокол/ROM-search-2026-12-08/analysis/idle-control-2026-12-11/evidence.json",
+      "sha256": "fff79cf7f3d7204468fccef81a1e4c9a7c03233f6b07e2436cfa17eba22eedf9",
+      "sessions": [
+        "044831b4",
+        "52388b5a"
+      ],
+      "roms": [
+        "S103955407B",
+        "S103955412C"
+      ]
+    },
+    "discrete-inputs": {
+      "path": "Источники/Fenix52-протокол/ROM-search-2026-12-08/analysis/discrete-inputs-2026-12-11/evidence.json",
+      "sha256": "ca391773db196ac62c7e72eae79b19e8a4764789a42d5e3faa8a02213b9b80ae",
+      "sessions": [
+        "044831b4",
+        "52388b5a"
+      ],
+      "roms": [
+        "S103955407B",
+        "S103955412C"
+      ]
+    },
+    "aux-idle": {
+      "path": "Источники/Fenix52-протокол/ROM-search-2026-12-08/analysis/aux-idle-2026-12-11/evidence.json",
+      "sha256": "4d81c60d97b70295cabbc2f0228d52d22926e16478e09d32b9085da023d1daac",
+      "sessions": [
+        "044831b4",
+        "52388b5a"
+      ],
+      "roms": [
+        "S103955407B",
+        "S103955412C"
+      ]
+    }
+  },
+  "policy": {
+    "preserve_raw": true,
+    "review_on_new_evidence": true,
+    "working_formulas_accepted": true,
+    "do_not_merge_adjacent_without_evidence": true,
+    "accept_supported_indirect_identification": true,
+    "acceptance_note": "11.12.2026: пользователь считает согласованное косвенное определение с практической уверенностью порядка75% достаточным для рабочего профиля. Не требовать абсолютного доказательства; основания, допущения и варианты сохранять для коррекции. Число75% — критерий пользователя, не измеренная вероятность."
+  },
+  "fields": [
+    {
+      "index": 0,
+      "address": "1F60",
+      "name": "Назначение неизвестно",
+      "meaning_status": "unknown",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 16,
+        "max": 16,
+        "unique": 1
+      }
+    },
+    {
+      "index": 1,
+      "address": "1F61",
+      "name": "Назначение неизвестно",
+      "meaning_status": "unknown",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 99,
+        "max": 99,
+        "unique": 1
+      }
+    },
+    {
+      "index": 2,
+      "address": "1F62",
+      "name": "Назначение неизвестно",
+      "meaning_status": "unknown",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 71,
+        "max": 71,
+        "unique": 1
+      }
+    },
+    {
+      "index": 3,
+      "address": "1F63",
+      "name": "Назначение неизвестно",
+      "meaning_status": "unknown",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 7,
+        "max": 7,
+        "unique": 1
+      }
+    },
+    {
+      "index": 4,
+      "address": "1F64",
+      "name": "Назначение неизвестно",
+      "meaning_status": "unknown",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 69,
+        "max": 69,
+        "unique": 1
+      }
+    },
+    {
+      "index": 5,
+      "address": "1F65",
+      "name": "Назначение неизвестно",
+      "meaning_status": "unknown",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 50,
+        "max": 50,
+        "unique": 1
+      }
+    },
+    {
+      "index": 6,
+      "address": "1F66",
+      "name": "Назначение неизвестно",
+      "meaning_status": "unknown",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 6,
+        "max": 6,
+        "unique": 1
+      }
+    },
+    {
+      "index": 7,
+      "address": "1F67",
+      "name": "Назначение неизвестно",
+      "meaning_status": "unknown",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 6,
+        "max": 6,
+        "unique": 1
+      }
+    },
+    {
+      "index": 8,
+      "address": "1F68",
+      "name": "Назначение неизвестно",
+      "meaning_status": "unknown",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 150,
+        "max": 150,
+        "unique": 1
+      }
+    },
+    {
+      "index": 9,
+      "address": "1F69",
+      "name": "Назначение неизвестно",
+      "meaning_status": "unknown",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 20,
+        "max": 20,
+        "unique": 1
+      }
+    },
+    {
+      "index": 10,
+      "address": "1F6A",
+      "name": "Назначение неизвестно",
+      "meaning_status": "unknown",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 8,
+        "max": 8,
+        "unique": 1
+      }
+    },
+    {
+      "index": 11,
+      "address": "1D02",
+      "name": "Назначение неизвестно",
+      "meaning_status": "unknown",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 96,
+        "max": 96,
+        "unique": 1
+      }
+    },
+    {
+      "index": 12,
+      "address": "1D03",
+      "name": "Назначение неизвестно",
+      "meaning_status": "unknown",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 105,
+        "max": 105,
+        "unique": 1
+      }
+    },
+    {
+      "index": 13,
+      "address": "1D04",
+      "name": "Назначение неизвестно",
+      "meaning_status": "unknown",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 65,
+        "max": 65,
+        "unique": 1
+      }
+    },
+    {
+      "index": 14,
+      "address": "8005",
+      "name": "Назначение неизвестно",
+      "meaning_status": "unknown",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 128,
+        "max": 128,
+        "unique": 1
+      }
+    },
+    {
+      "index": 15,
+      "address": "040B",
+      "name": "Назначение неизвестно",
+      "meaning_status": "unknown",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 108,
+        "max": 108,
+        "unique": 1
+      }
+    },
+    {
+      "index": 16,
+      "address": "040C",
+      "name": "Назначение неизвестно",
+      "meaning_status": "unknown",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 131,
+        "max": 131,
+        "unique": 1
+      }
+    },
+    {
+      "index": 17,
+      "address": "8000",
+      "name": "Назначение неизвестно",
+      "meaning_status": "unknown",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 124,
+        "max": 124,
+        "unique": 1
+      }
+    },
+    {
+      "index": 18,
+      "address": "8001",
+      "name": "Назначение неизвестно",
+      "meaning_status": "unknown",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 139,
+        "max": 139,
+        "unique": 1
+      }
+    },
+    {
+      "index": 19,
+      "address": "1F6F",
+      "name": "Назначение неизвестно",
+      "meaning_status": "unknown",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 144,
+        "max": 144,
+        "unique": 1
+      }
+    },
+    {
+      "index": 20,
+      "address": "1F70",
+      "name": "Назначение неизвестно",
+      "meaning_status": "unknown",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 52,
+        "max": 52,
+        "unique": 1
+      }
+    },
+    {
+      "index": 21,
+      "address": "1F71",
+      "name": "Назначение неизвестно",
+      "meaning_status": "unknown",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 98,
+        "max": 98,
+        "unique": 1
+      }
+    },
+    {
+      "index": 22,
+      "address": "1F72",
+      "name": "Назначение неизвестно",
+      "meaning_status": "unknown",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 113,
+        "max": 113,
+        "unique": 1
+      }
+    },
+    {
+      "index": 23,
+      "address": "1F73",
+      "name": "Назначение неизвестно",
+      "meaning_status": "unknown",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 16,
+        "max": 16,
+        "unique": 1
+      }
+    },
+    {
+      "index": 24,
+      "address": "8F37",
+      "name": "Повторяемая константа ROM",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 0,
+        "unique": 1
+      }
+    },
+    {
+      "index": 25,
+      "address": "8F37",
+      "name": "Повторяемая константа ROM",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 0,
+        "unique": 1
+      }
+    },
+    {
+      "index": 26,
+      "address": "8F37",
+      "name": "Повторяемая константа ROM",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 0,
+        "unique": 1
+      }
+    },
+    {
+      "index": 27,
+      "address": "8F37",
+      "name": "Повторяемая константа ROM",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 0,
+        "unique": 1
+      }
+    },
+    {
+      "index": 28,
+      "address": "0060",
+      "name": "Давление впуска · MAP",
+      "meaning_status": "mapped",
+      "scale_status": "working",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "units"
+      ],
+      "evidence": [
+        "D594..D59B ADC -> R96; 2D64..2D8C -> 0464 bit02"
+      ],
+      "parameter_ids": [
+        "map_A_kpa"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 40,
+        "max": 244,
+        "unique": 32
+      },
+      "role": "single"
+    },
+    {
+      "index": 29,
+      "address": "0063",
+      "name": "Напряжение питания",
+      "meaning_status": "mapped",
+      "scale_status": "working",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "units"
+      ],
+      "evidence": [
+        "D564..D569 ADC conversion -> R99; 2BFF..2C50 -> 0469 bit04"
+      ],
+      "parameter_ids": [
+        "battery_v"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 76,
+        "max": 187,
+        "unique": 27
+      },
+      "role": "single"
+    },
+    {
+      "index": 30,
+      "address": "0061",
+      "name": "Температура ОЖ",
+      "meaning_status": "mapped",
+      "scale_status": "working",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "units"
+      ],
+      "evidence": [
+        "2CE8..2D09 fault substitution uses 0464 bit08 and writes R97"
+      ],
+      "parameter_ids": [
+        "coolant_c"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 121,
+        "max": 144,
+        "unique": 24
+      },
+      "role": "single"
+    },
+    {
+      "index": 31,
+      "address": "0062",
+      "name": "Температура воздуха",
+      "meaning_status": "mapped",
+      "scale_status": "working",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "units"
+      ],
+      "evidence": [
+        "D575..D57C ADC -> R98; 2BB5..2BE7 checks 0464 bit04"
+      ],
+      "parameter_ids": [
+        "intake_c"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 122,
+        "max": 123,
+        "unique": 2
+      },
+      "role": "single"
+    },
+    {
+      "index": 32,
+      "address": "0084",
+      "name": "Положение дросселя",
+      "meaning_status": "mapped",
+      "scale_status": "working",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "units"
+      ],
+      "evidence": [
+        "D46B..D472 ADC -> R132; 2F8C..2FB0 -> 0465 bit20"
+      ],
+      "parameter_ids": [
+        "tps_signal_v"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 21,
+        "max": 39,
+        "unique": 14
+      },
+      "role": "single"
+    },
+    {
+      "index": 33,
+      "address": "0095",
+      "name": "Сигнал лямбды",
+      "meaning_status": "mapped",
+      "scale_status": "working",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "units"
+      ],
+      "evidence": [
+        "D4A5..D4AC ADC -> R149; 2EF3..2F53 -> 0464 bit20"
+      ],
+      "parameter_ids": [
+        "lambda_signal_v"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 252,
+        "max": 255,
+        "unique": 4
+      },
+      "role": "single"
+    },
+    {
+      "index": 34,
+      "address": "0065",
+      "name": "Давление кондиционера",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields"
+      ],
+      "evidence": [],
+      "parameter_ids": [
+        "field_34"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 0,
+        "unique": 1
+      },
+      "role": "single"
+    },
+    {
+      "index": 35,
+      "address": "007C",
+      "name": "Контроль подогрева лямбды · ст. байт",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "control-groups",
+        "lambda-states"
+      ],
+      "evidence": [
+        "control-groups:52",
+        "lambda-states: single BE16 control-feedback word, bank1 R101:R102 through043C:043D to bank0 R124:R125; physical units not established"
+      ],
+      "parameter_ids": [
+        "heater_feedback"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 11,
+        "max": 14,
+        "unique": 2
+      },
+      "role": "high"
+    },
+    {
+      "index": 36,
+      "address": "007D",
+      "name": "Контроль подогрева лямбды · мл. байт",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "control-groups",
+        "lambda-states"
+      ],
+      "evidence": [
+        "control-groups:52",
+        "lambda-states: single BE16 control-feedback word, bank1 R101:R102 through043C:043D to bank0 R124:R125; physical units not established"
+      ],
+      "parameter_ids": [
+        "heater_feedback"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 37,
+        "max": 238,
+        "unique": 15
+      },
+      "role": "low"
+    },
+    {
+      "index": 37,
+      "address": "00D1",
+      "name": "Температура ЭБУ",
+      "meaning_status": "mapped",
+      "scale_status": "working",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "units"
+      ],
+      "evidence": [
+        "D5CF..D5D6: ADC selector9 -> R209; 2D27/2D3D compare thresholds, call300E with DTC432/513 flag indices"
+      ],
+      "parameter_ids": [
+        "ecu_temp_c"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 129,
+        "max": 134,
+        "unique": 6
+      },
+      "role": "single"
+    },
+    {
+      "index": 38,
+      "address": "006D",
+      "name": "Обороты",
+      "meaning_status": "mapped",
+      "scale_status": "working",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "units"
+      ],
+      "evidence": [
+        "239F..243F period calculation; F5 9A semantics and physical scale unresolved"
+      ],
+      "parameter_ids": [
+        "rpm"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 63,
+        "unique": 29
+      },
+      "role": "single"
+    },
+    {
+      "index": 39,
+      "address": "0077",
+      "name": "Скорость",
+      "meaning_status": "mapped",
+      "scale_status": "confirmed",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "road-speed-confirmation"
+      ],
+      "evidence": [
+        "3DBC..3E89 captures; 34C2..34CA calculation; numerator ROM8324=569",
+        "2026-12-11: user confirmed speed[km/h]=b39 after moving session044831b4."
+      ],
+      "parameter_ids": [
+        "field_39"
+      ],
+      "observed": {
+        "session": "044831b4",
+        "min": 0,
+        "max": 52,
+        "unique": 52
+      },
+      "role": "single"
+    },
+    {
+      "index": 40,
+      "address": "00E1",
+      "name": "Служебные входы A",
+      "meaning_status": "partial_flags",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "discrete-inputs"
+      ],
+      "evidence": [
+        "407B bank0 3385 P69 &00 xor00 -> R225/00E1; D663 ->042C; bank1 BA42 ->R197",
+        "Startup/service flags; individual functions unknown. Sequence occurs before engine start in stationary recording."
+      ],
+      "parameter_ids": [
+        "service_inputs_a"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 7,
+        "unique": 3
+      },
+      "role": "single",
+      "interpretation_limits": [
+        "Both downloaded ROMs mask40/41 to zero,44 to80,45 to06; saved vehicle frames contradict these masks. Exact vehicle firmware identity is NOT verified.",
+        "Possible variant masks, other indirect writes or a different active snapshot path. Source tracing in downloaded ROMs alone does not prove vehicle bit mappings.",
+        "45.mask08 is inferred from motion correlation and paired41.mask02; another motion-related signal remains an alternative.",
+        "Base TI manual does not document this derivative peripheral layout: do not assign generic GPIO/pin functions from P69/P6A addresses.",
+        "Frames every roughly0.38s undersample pulse inputs. Levels are not movement/health flags, and edge counts cannot recover RPM/speed/frequency.",
+        "Paired snapshots are not bit-identical or necessarily simultaneous. Do not merge40/41 or44/45 into words or deduplicate41/45.",
+        "No clutch, brake, AC or automatic-transmission assignment is established. External ignition request source remains unspecified.",
+        "No new car measurements were performed; this is ROM analysis and replay of two saved recordings."
+      ],
+      "open_questions": [
+        "Meaning of startup bits0/1/2 and constant bits3..7.",
+        "Reconcile the downloaded ROM snapshot masks with this vehicle."
+      ],
+      "observed_sessions": {
+        "2026-12-11-движение-044831b4": {
+          "value_counts": {
+            "0": 36,
+            "1": 2,
+            "3": 4,
+            "7": 5303
+          },
+          "bits": {
+            "0": {
+              "on_frames": 5309,
+              "edges": 1,
+              "first_edge_row": 36
+            },
+            "1": {
+              "on_frames": 5307,
+              "edges": 1,
+              "first_edge_row": 38
+            },
+            "2": {
+              "on_frames": 5303,
+              "edges": 1,
+              "first_edge_row": 42
+            },
+            "3": {
+              "on_frames": 0,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "4": {
+              "on_frames": 0,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "5": {
+              "on_frames": 0,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "6": {
+              "on_frames": 0,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "7": {
+              "on_frames": 0,
+              "edges": 0,
+              "first_edge_row": null
+            }
+          },
+          "startup_changes": [
+            {
+              "row": 0,
+              "time_s": 0.37832499999999997,
+              "low7": 0,
+              "rpm": 0,
+              "speed_kmh": 0
+            },
+            {
+              "row": 36,
+              "time_s": 14.075944,
+              "low7": 1,
+              "rpm": 896,
+              "speed_kmh": 0
+            },
+            {
+              "row": 38,
+              "time_s": 14.839782999999999,
+              "low7": 3,
+              "rpm": 896,
+              "speed_kmh": 0
+            },
+            {
+              "row": 42,
+              "time_s": 16.353081,
+              "low7": 7,
+              "rpm": 832,
+              "speed_kmh": 0
+            }
+          ]
+        },
+        "2026-12-09-тест-на-машине-52388b5a": {
+          "value_counts": {
+            "0": 10,
+            "3": 2,
+            "7": 931
+          },
+          "bits": {
+            "0": {
+              "on_frames": 933,
+              "edges": 1,
+              "first_edge_row": 10
+            },
+            "1": {
+              "on_frames": 933,
+              "edges": 1,
+              "first_edge_row": 10
+            },
+            "2": {
+              "on_frames": 931,
+              "edges": 1,
+              "first_edge_row": 12
+            },
+            "3": {
+              "on_frames": 0,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "4": {
+              "on_frames": 0,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "5": {
+              "on_frames": 0,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "6": {
+              "on_frames": 0,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "7": {
+              "on_frames": 0,
+              "edges": 0,
+              "first_edge_row": null
+            }
+          },
+          "startup_changes": [
+            {
+              "row": 0,
+              "time_s": -4.156452000000001,
+              "low7": 0,
+              "rpm": 0,
+              "speed_kmh": 0
+            },
+            {
+              "row": 10,
+              "time_s": -0.40317099999999845,
+              "low7": 3,
+              "rpm": 0,
+              "speed_kmh": 0
+            },
+            {
+              "row": 12,
+              "time_s": 0.361499,
+              "low7": 7,
+              "rpm": 0,
+              "speed_kmh": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 41,
+      "address": "00E2",
+      "name": "Импульсные входы A",
+      "meaning_status": "partial_flags",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "discrete-inputs"
+      ],
+      "evidence": [
+        "407B bank0 338D P6A &00 xor00 -> R226/00E2; D667 ->042D; bank1 BA47 ->R198",
+        "Vehicle-speed pulse level; bank0 3DD1 tests P6A.02 before interval capture/averaging. Corroborated by both recordings.",
+        "Engine phase/cam pulse level; bank0 3929/3A27/3A43 selects phase alignment and PACT offsets using P6A.08."
+      ],
+      "parameter_ids": [
+        "pulse_inputs_a"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 35,
+        "max": 59,
+        "unique": 4
+      },
+      "role": "single",
+      "interpretation_limits": [
+        "Both downloaded ROMs mask40/41 to zero,44 to80,45 to06; saved vehicle frames contradict these masks. Exact vehicle firmware identity is NOT verified.",
+        "Possible variant masks, other indirect writes or a different active snapshot path. Source tracing in downloaded ROMs alone does not prove vehicle bit mappings.",
+        "45.mask08 is inferred from motion correlation and paired41.mask02; another motion-related signal remains an alternative.",
+        "Base TI manual does not document this derivative peripheral layout: do not assign generic GPIO/pin functions from P69/P6A addresses.",
+        "Frames every roughly0.38s undersample pulse inputs. Levels are not movement/health flags, and edge counts cannot recover RPM/speed/frequency.",
+        "Paired snapshots are not bit-identical or necessarily simultaneous. Do not merge40/41 or44/45 into words or deduplicate41/45.",
+        "No clutch, brake, AC or automatic-transmission assignment is established. External ignition request source remains unspecified.",
+        "No new car measurements were performed; this is ROM analysis and replay of two saved recordings."
+      ],
+      "open_questions": [
+        "Meaning of bit4 (engine-associated activity) and constant bits0/2/5/6/7.",
+        "Reconcile the downloaded ROM snapshot masks with this vehicle."
+      ],
+      "observed_sessions": {
+        "2026-12-11-движение-044831b4": {
+          "value_counts": {
+            "33": 683,
+            "35": 688,
+            "41": 650,
+            "43": 773,
+            "49": 642,
+            "51": 649,
+            "57": 641,
+            "59": 619
+          },
+          "bits": {
+            "0": {
+              "on_frames": 5345,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "1": {
+              "on_frames": 2729,
+              "edges": 1923,
+              "first_edge_row": 275
+            },
+            "2": {
+              "on_frames": 0,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "3": {
+              "on_frames": 2683,
+              "edges": 2757,
+              "first_edge_row": 29
+            },
+            "4": {
+              "on_frames": 2551,
+              "edges": 2661,
+              "first_edge_row": 27
+            },
+            "5": {
+              "on_frames": 5345,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "6": {
+              "on_frames": 0,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "7": {
+              "on_frames": 0,
+              "edges": 0,
+              "first_edge_row": null
+            }
+          },
+          "startup_changes": []
+        },
+        "2026-12-09-тест-на-машине-52388b5a": {
+          "value_counts": {
+            "35": 620,
+            "43": 123,
+            "51": 95,
+            "59": 105
+          },
+          "bits": {
+            "0": {
+              "on_frames": 943,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "1": {
+              "on_frames": 943,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "2": {
+              "on_frames": 0,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "3": {
+              "on_frames": 228,
+              "edges": 239,
+              "first_edge_row": 495
+            },
+            "4": {
+              "on_frames": 200,
+              "edges": 232,
+              "first_edge_row": 493
+            },
+            "5": {
+              "on_frames": 943,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "6": {
+              "on_frames": 0,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "7": {
+              "on_frames": 0,
+              "edges": 0,
+              "first_edge_row": null
+            }
+          },
+          "startup_changes": []
+        }
+      },
+      "bit_labels": [
+        {
+          "mask": 2,
+          "name": "Импульс скорости A",
+          "on": "скорость A: уровень 1",
+          "off": "скорость A: уровень 0"
+        },
+        {
+          "mask": 8,
+          "name": "ДПРВ A",
+          "on": "ДПРВ A: уровень 1",
+          "off": "ДПРВ A: уровень 0"
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "address": "0369",
+      "name": "Детонация · уровень канала 0",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "control-groups",
+        "knock-ignition"
+      ],
+      "evidence": [
+        "control-groups:42/43",
+        "knock-ignition:levels"
+      ],
+      "parameter_ids": [
+        "knock_0"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 7,
+        "unique": 8
+      },
+      "role": "single",
+      "observed_road": {
+        "session": "044831b4",
+        "frames": 5345,
+        "min": 0,
+        "max": 38,
+        "nonzero": 1961
+      }
+    },
+    {
+      "index": 43,
+      "address": "036A",
+      "name": "Детонация · уровень канала 4",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "control-groups",
+        "knock-ignition"
+      ],
+      "evidence": [
+        "control-groups:42/43",
+        "knock-ignition:levels"
+      ],
+      "parameter_ids": [
+        "knock_4"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 6,
+        "unique": 3
+      },
+      "role": "single",
+      "observed_road": {
+        "session": "044831b4",
+        "frames": 5345,
+        "min": 0,
+        "max": 15,
+        "nonzero": 230
+      }
+    },
+    {
+      "index": 44,
+      "address": "00E5",
+      "name": "Служебные входы B",
+      "meaning_status": "partial_flags",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "discrete-inputs"
+      ],
+      "evidence": [
+        "407B bank1 526D P69 &80 xor80 ->R201; B96A ->0446; bank0 D6B2 ->R229/00E5",
+        "Pulse-diagnostic input, inverted P69.80. bank1 41FE/41B5 and pulse state machine3DDD/3E25; not an engine fault flag."
+      ],
+      "parameter_ids": [
+        "service_inputs_b"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 1,
+        "max": 159,
+        "unique": 10
+      },
+      "role": "single",
+      "interpretation_limits": [
+        "Both downloaded ROMs mask40/41 to zero,44 to80,45 to06; saved vehicle frames contradict these masks. Exact vehicle firmware identity is NOT verified.",
+        "Possible variant masks, other indirect writes or a different active snapshot path. Source tracing in downloaded ROMs alone does not prove vehicle bit mappings.",
+        "45.mask08 is inferred from motion correlation and paired41.mask02; another motion-related signal remains an alternative.",
+        "Base TI manual does not document this derivative peripheral layout: do not assign generic GPIO/pin functions from P69/P6A addresses.",
+        "Frames every roughly0.38s undersample pulse inputs. Levels are not movement/health flags, and edge counts cannot recover RPM/speed/frequency.",
+        "Paired snapshots are not bit-identical or necessarily simultaneous. Do not merge40/41 or44/45 into words or deduplicate41/45.",
+        "No clutch, brake, AC or automatic-transmission assignment is established. External ignition request source remains unspecified.",
+        "No new car measurements were performed; this is ROM analysis and replay of two saved recordings."
+      ],
+      "open_questions": [
+        "Meaning of startup bits0..4 and constant bits5/6.",
+        "Reconcile the downloaded ROM snapshot masks with this vehicle."
+      ],
+      "observed_sessions": {
+        "2026-12-11-движение-044831b4": {
+          "value_counts": {
+            "1": 6,
+            "3": 4,
+            "7": 4,
+            "23": 3,
+            "31": 1708,
+            "129": 17,
+            "131": 15,
+            "135": 11,
+            "151": 1,
+            "159": 3576
+          },
+          "bits": {
+            "0": {
+              "on_frames": 5345,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "1": {
+              "on_frames": 5322,
+              "edges": 1,
+              "first_edge_row": 23
+            },
+            "2": {
+              "on_frames": 5303,
+              "edges": 1,
+              "first_edge_row": 42
+            },
+            "3": {
+              "on_frames": 5284,
+              "edges": 3,
+              "first_edge_row": 60
+            },
+            "4": {
+              "on_frames": 5288,
+              "edges": 1,
+              "first_edge_row": 57
+            },
+            "5": {
+              "on_frames": 0,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "6": {
+              "on_frames": 0,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "7": {
+              "on_frames": 3620,
+              "edges": 1052,
+              "first_edge_row": 1
+            }
+          },
+          "startup_changes": [
+            {
+              "row": 0,
+              "time_s": 0.37832499999999997,
+              "low7": 1,
+              "rpm": 0,
+              "speed_kmh": 0
+            },
+            {
+              "row": 23,
+              "time_s": 9.113109,
+              "low7": 3,
+              "rpm": 0,
+              "speed_kmh": 0
+            },
+            {
+              "row": 42,
+              "time_s": 16.353081,
+              "low7": 7,
+              "rpm": 832,
+              "speed_kmh": 0
+            },
+            {
+              "row": 57,
+              "time_s": 22.056265,
+              "low7": 23,
+              "rpm": 896,
+              "speed_kmh": 0
+            },
+            {
+              "row": 60,
+              "time_s": 23.191738,
+              "low7": 31,
+              "rpm": 896,
+              "speed_kmh": 0
+            },
+            {
+              "row": 62,
+              "time_s": 23.959485,
+              "low7": 23,
+              "rpm": 896,
+              "speed_kmh": 0
+            },
+            {
+              "row": 63,
+              "time_s": 24.342838,
+              "low7": 31,
+              "rpm": 896,
+              "speed_kmh": 0
+            }
+          ]
+        },
+        "2026-12-09-тест-на-машине-52388b5a": {
+          "value_counts": {
+            "1": 1,
+            "3": 1,
+            "7": 2,
+            "23": 2,
+            "31": 291,
+            "129": 5,
+            "131": 4,
+            "135": 3,
+            "151": 2,
+            "159": 632
+          },
+          "bits": {
+            "0": {
+              "on_frames": 943,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "1": {
+              "on_frames": 937,
+              "edges": 1,
+              "first_edge_row": 6
+            },
+            "2": {
+              "on_frames": 932,
+              "edges": 1,
+              "first_edge_row": 11
+            },
+            "3": {
+              "on_frames": 923,
+              "edges": 1,
+              "first_edge_row": 20
+            },
+            "4": {
+              "on_frames": 927,
+              "edges": 1,
+              "first_edge_row": 16
+            },
+            "5": {
+              "on_frames": 0,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "6": {
+              "on_frames": 0,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "7": {
+              "on_frames": 646,
+              "edges": 384,
+              "first_edge_row": 2
+            }
+          },
+          "startup_changes": [
+            {
+              "row": 0,
+              "time_s": -4.156452000000001,
+              "low7": 1,
+              "rpm": 0,
+              "speed_kmh": 0
+            },
+            {
+              "row": 6,
+              "time_s": -1.9292089999999988,
+              "low7": 3,
+              "rpm": 0,
+              "speed_kmh": 0
+            },
+            {
+              "row": 11,
+              "time_s": -0.019902000000001863,
+              "low7": 7,
+              "rpm": 0,
+              "speed_kmh": 0
+            },
+            {
+              "row": 16,
+              "time_s": 1.873549,
+              "low7": 23,
+              "rpm": 0,
+              "speed_kmh": 0
+            },
+            {
+              "row": 20,
+              "time_s": 3.400467,
+              "low7": 31,
+              "rpm": 0,
+              "speed_kmh": 0
+            }
+          ]
+        }
+      },
+      "bit_labels": [
+        {
+          "mask": 128,
+          "name": "Вход импульсной диагностики",
+          "on": "диагностический вход активен",
+          "off": "диагностический вход неактивен"
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "address": "00E6",
+      "name": "Импульсные входы B / запрос УОЗ",
+      "meaning_status": "partial_flags",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "discrete-inputs"
+      ],
+      "evidence": [
+        "407B bank1 5275 P6A &06 ->R202; B96E ->0447; bank0 D6B7 ->R230/00E6",
+        "Cam pulse level; bank1 5144/517B test P6A.01 and call4CD1 for diagnostic314 (mask40 in row1).",
+        "Two active-low external ignition-correction requests; selector at044D, maps8A8C/8A9E/8AB0 ->0347 ->ignition sum2979. Supplier of request not identified.",
+        "Second motion-associated pulse level, interpreted as speed input B from recordings; exact firmware consumer untraced."
+      ],
+      "parameter_ids": [
+        "pulse_inputs_b"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 14,
+        "max": 63,
+        "unique": 8
+      },
+      "role": "single",
+      "interpretation_limits": [
+        "Both downloaded ROMs mask40/41 to zero,44 to80,45 to06; saved vehicle frames contradict these masks. Exact vehicle firmware identity is NOT verified.",
+        "Possible variant masks, other indirect writes or a different active snapshot path. Source tracing in downloaded ROMs alone does not prove vehicle bit mappings.",
+        "45.mask08 is inferred from motion correlation and paired41.mask02; another motion-related signal remains an alternative.",
+        "Base TI manual does not document this derivative peripheral layout: do not assign generic GPIO/pin functions from P69/P6A addresses.",
+        "Frames every roughly0.38s undersample pulse inputs. Levels are not movement/health flags, and edge counts cannot recover RPM/speed/frequency.",
+        "Paired snapshots are not bit-identical or necessarily simultaneous. Do not merge40/41 or44/45 into words or deduplicate41/45.",
+        "No clutch, brake, AC or automatic-transmission assignment is established. External ignition request source remains unspecified.",
+        "No new car measurements were performed; this is ROM analysis and replay of two saved recordings."
+      ],
+      "open_questions": [
+        "Meaning of bits4/5 (engine-associated activity) and constant bits6/7.",
+        "Reconcile the downloaded ROM snapshot masks with this vehicle."
+      ],
+      "observed_sessions": {
+        "2026-12-11-движение-044831b4": {
+          "value_counts": {
+            "6": 454,
+            "7": 461,
+            "14": 472,
+            "15": 523,
+            "22": 424,
+            "23": 371,
+            "30": 453,
+            "31": 425,
+            "38": 216,
+            "39": 216,
+            "46": 231,
+            "47": 216,
+            "54": 214,
+            "55": 223,
+            "62": 201,
+            "63": 245
+          },
+          "bits": {
+            "0": {
+              "on_frames": 2680,
+              "edges": 2755,
+              "first_edge_row": 29
+            },
+            "1": {
+              "on_frames": 5345,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "2": {
+              "on_frames": 5345,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "3": {
+              "on_frames": 2766,
+              "edges": 1909,
+              "first_edge_row": 275
+            },
+            "4": {
+              "on_frames": 2556,
+              "edges": 2706,
+              "first_edge_row": 30
+            },
+            "5": {
+              "on_frames": 1762,
+              "edges": 2306,
+              "first_edge_row": 29
+            },
+            "6": {
+              "on_frames": 0,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "7": {
+              "on_frames": 0,
+              "edges": 0,
+              "first_edge_row": null
+            }
+          },
+          "startup_changes": []
+        },
+        "2026-12-09-тест-на-машине-52388b5a": {
+          "value_counts": {
+            "14": 586,
+            "15": 87,
+            "30": 66,
+            "31": 67,
+            "46": 31,
+            "47": 34,
+            "62": 35,
+            "63": 37
+          },
+          "bits": {
+            "0": {
+              "on_frames": 225,
+              "edges": 231,
+              "first_edge_row": 495
+            },
+            "1": {
+              "on_frames": 943,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "2": {
+              "on_frames": 943,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "3": {
+              "on_frames": 943,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "4": {
+              "on_frames": 205,
+              "edges": 216,
+              "first_edge_row": 493
+            },
+            "5": {
+              "on_frames": 137,
+              "edges": 181,
+              "first_edge_row": 495
+            },
+            "6": {
+              "on_frames": 0,
+              "edges": 0,
+              "first_edge_row": null
+            },
+            "7": {
+              "on_frames": 0,
+              "edges": 0,
+              "first_edge_row": null
+            }
+          },
+          "startup_changes": []
+        }
+      },
+      "bit_labels": [
+        {
+          "mask": 1,
+          "name": "ДПРВ B",
+          "on": "ДПРВ B: уровень 1",
+          "off": "ДПРВ B: уровень 0"
+        },
+        {
+          "mask": 2,
+          "name": "Внешний запрос коррекции УОЗ A",
+          "on": "запрос УОЗ A отсутствует",
+          "off": "запрос УОЗ A активен"
+        },
+        {
+          "mask": 4,
+          "name": "Внешний запрос коррекции УОЗ B",
+          "on": "запрос УОЗ B отсутствует",
+          "off": "запрос УОЗ B активен"
+        },
+        {
+          "mask": 8,
+          "name": "Импульс скорости B",
+          "on": "скорость B: уровень 1",
+          "off": "скорость B: уровень 0"
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "address": "00E7",
+      "name": "Внешние входы двигателя",
+      "meaning_status": "partial_flags",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "aux-idle"
+      ],
+      "evidence": [
+        "bank1 ADC channels0..3 viaP70/P72 -> compare thresholds -> bitsR203(407B)/R209(412C) ->0448 ->bank0 00E7 ->46"
+      ],
+      "parameter_ids": [
+        "external_inputs"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 1,
+        "max": 1,
+        "unique": 1
+      },
+      "observed_sessions": {
+        "2026-12-11-движение-044831b4": {
+          "frames": 5345,
+          "value_counts": {
+            "1": 5345
+          }
+        },
+        "2026-12-09-тест-на-машине-52388b5a": {
+          "frames": 943,
+          "value_counts": {
+            "1": 943
+          }
+        }
+      },
+      "integration_status": "research_only_pending_next_release",
+      "role": "single",
+      "interpretation_limits": [
+        "No assignment of02 to clutch/brake/gearbox without evidence.",
+        "All recordings show01, so individual switch assignments are ROM-based, not vehicle toggle tests.",
+        "Do not convert four thresholded bits into measured volts; analog readings are absent."
+      ]
+    },
+    {
+      "index": 47,
+      "address": "0082",
+      "name": "Дроссель / нагрузка",
+      "meaning_status": "mapped_bits",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "engine-states"
+      ],
+      "evidence": [
+        "ROM407B: B727..B806, B8CF..B8DC (47); B0B3..B5D5 (88); 9DB1..A2DE (83/84). 412C: same state numbers and key writes at +0x18; different table/internal RAM addresses.",
+        "Road044831b4: 5345 frames; transitions are sampled, not necessarily atomic."
+      ],
+      "parameter_ids": [
+        "throttle_load_flags"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 1,
+        "unique": 2
+      },
+      "bits": [
+        {
+          "mask": 1,
+          "name": "Закрытый дроссель",
+          "source": "bank0 B76D..B78C; normalized TPS R118=max(R132-RAM0206,0); threshold2, clear above3; fault fallback MAP/RPM"
+        },
+        {
+          "mask": 2,
+          "name": "Полная нагрузка",
+          "source": "bank0 B7D2..B805; normalized TPS versus table8CF0, MAP fallback160; 9C25 selects full-load table"
+        },
+        {
+          "mask": 8,
+          "name": "Компаратор лямбды: ниже порога",
+          "source": "bank0 R130.mask08"
+        }
+      ],
+      "observed_road": {
+        "session": "044831b4",
+        "states": {
+          "0": {
+            "frames": 2150,
+            "moving": 2077,
+            "zero_injection_running": 0,
+            "rpm_range": [
+              512,
+              3072
+            ],
+            "flag47": {
+              "0": 2150
+            }
+          },
+          "1": {
+            "frames": 3189,
+            "moving": 1601,
+            "zero_injection_running": 156,
+            "rpm_range": [
+              0,
+              2976
+            ],
+            "flag47": {
+              "1": 3189
+            }
+          },
+          "2": {
+            "frames": 6,
+            "moving": 6,
+            "zero_injection_running": 0,
+            "rpm_range": [
+              1248,
+              1856
+            ],
+            "flag47": {
+              "2": 6
+            }
+          }
+        }
+      },
+      "unmapped_masks": [
+        4,
+        16,
+        32,
+        64,
+        128
+      ]
+    },
+    {
+      "index": 48,
+      "address": "003D",
+      "name": "Команда впрыска · старший байт",
+      "meaning_status": "mapped",
+      "scale_status": "working",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "units"
+      ],
+      "evidence": [],
+      "parameter_ids": [
+        "inject_ms"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 10,
+        "unique": 7
+      },
+      "role": "high"
+    },
+    {
+      "index": 49,
+      "address": "003E",
+      "name": "Команда впрыска · младший байт",
+      "meaning_status": "mapped",
+      "scale_status": "working",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "units"
+      ],
+      "evidence": [],
+      "parameter_ids": [
+        "inject_ms"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 255,
+        "unique": 163
+      },
+      "role": "low"
+    },
+    {
+      "index": 50,
+      "address": "007A",
+      "name": "УОЗ · расчёт ЭБУ",
+      "meaning_status": "mapped",
+      "scale_status": "working",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "units",
+        "knock-ignition"
+      ],
+      "evidence": [
+        "knock-ignition:angle"
+      ],
+      "parameter_ids": [
+        "ignition_deg"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 18,
+        "unique": 14
+      },
+      "role": "single",
+      "observed_road": {
+        "session": "044831b4",
+        "frames": 5345,
+        "signed_range": [
+          -4,
+          24
+        ]
+      }
+    },
+    {
+      "index": 51,
+      "address": "030A",
+      "name": "Управление клапаном ХХ · ст. байт",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "control-groups",
+        "control-low-bytes",
+        "idle-control"
+      ],
+      "evidence": [
+        "control-groups:51",
+        "bank0 low address 030B omitted from fixed TX table27F1; control-low-bytes audit",
+        "idle-control:command51"
+      ],
+      "parameter_ids": [
+        "iac_command",
+        "iac_pwm_percent"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 243,
+        "unique": 26
+      },
+      "role": "high_only",
+      "observed_road": {
+        "session": "044831b4",
+        "frames": 5345,
+        "min": 0,
+        "max": 243,
+        "note": "Startup243; stationary settled median143."
+      }
+    },
+    {
+      "index": 52,
+      "address": "007E",
+      "name": "Подогрев лямбды · команда, ст. байт",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "control-groups",
+        "control-low-bytes",
+        "lambda-states"
+      ],
+      "evidence": [
+        "control-groups:52",
+        "bank0 low address 007F omitted from fixed TX table27F1; control-low-bytes audit",
+        "lambda-states: HIGH byte only of heater command, not heater current or proof of output enable; low007F absent"
+      ],
+      "parameter_ids": [
+        "heater_command"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 255,
+        "unique": 2
+      },
+      "role": "high_only"
+    },
+    {
+      "index": 53,
+      "address": "0312",
+      "name": "Флаги команд · вентилятор",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "fan-fields"
+      ],
+      "evidence": [
+        "fan-fields:53"
+      ],
+      "parameter_ids": [
+        "fan_commands"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 40,
+        "max": 40,
+        "unique": 1
+      },
+      "role": "single",
+      "road_observed": {
+        "session": "044831b4",
+        "values": [
+          40,
+          41
+        ]
+      },
+      "bit_flags": [
+        {
+          "mask": 1,
+          "name": "Малая скорость вентилятора",
+          "source": "fan-fields",
+          "output": "bank0 1048 mask02 / DTC514"
+        },
+        {
+          "mask": 2,
+          "name": "Высокая скорость вентилятора",
+          "source": "fan-fields",
+          "output": "bank0 1048 mask04 / DTC515"
+        }
+      ],
+      "notes": "Биты3 и5 относятся к другим выходам, не к скорости вентилятора. Их точное назначение не установлено в этом разборе. Команда не доказывает вращение."
+    },
+    {
+      "index": 54,
+      "address": "0313",
+      "name": "Сводные флаги · вентилятор/MIL",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "fan-fields"
+      ],
+      "evidence": [
+        "fan-fields:54"
+      ],
+      "parameter_ids": [
+        "fan_summary"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 4,
+        "max": 4,
+        "unique": 1
+      },
+      "role": "single",
+      "road_observed": {
+        "session": "044831b4",
+        "values": [
+          4,
+          5
+        ]
+      },
+      "bit_flags": [
+        {
+          "mask": 1,
+          "name": "Сводный запрос вентилятора",
+          "expression": "(b53 & 3) != 0",
+          "notes": "Копируется через другую часть программы, допускается переходное рассогласование полей."
+        },
+        {
+          "mask": 4,
+          "name": "Команда лампы MIL/λ",
+          "source": "bank1 1044 mask02 / DTC323"
+        }
+      ],
+      "notes": "Программная сводка, не обратная связь вращения. Прочие биты не расшифрованы."
+    },
+    {
+      "index": 55,
+      "address": "0080",
+      "name": "Управление EGR · старший байт",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "control-groups",
+        "control-low-bytes"
+      ],
+      "evidence": [
+        "control-groups:55",
+        "bank0 low address 0081 omitted from fixed TX table27F1; control-low-bytes audit"
+      ],
+      "parameter_ids": [
+        "egr_command"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 0,
+        "unique": 1
+      },
+      "role": "high_only"
+    },
+    {
+      "index": 56,
+      "address": "0464",
+      "name": "Сохранённые флаги DTC · группа 0",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 32,
+        "max": 32,
+        "unique": 1
+      },
+      "bits": [
+        {
+          "mask": 1,
+          "code": 112
+        },
+        {
+          "mask": 2,
+          "code": 121
+        },
+        {
+          "mask": 4,
+          "code": 122
+        },
+        {
+          "mask": 8,
+          "code": 123
+        },
+        {
+          "mask": 16,
+          "code": 513
+        },
+        {
+          "mask": 32,
+          "code": 212
+        },
+        {
+          "mask": 64,
+          "code": 113
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "address": "0465",
+      "name": "Сохранённые флаги DTC · группа 1",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 0,
+        "unique": 1
+      },
+      "bits": [
+        {
+          "mask": 1,
+          "code": 115
+        },
+        {
+          "mask": 2,
+          "code": 125
+        },
+        {
+          "mask": 16,
+          "code": 135
+        },
+        {
+          "mask": 4,
+          "code": 145
+        },
+        {
+          "mask": 8,
+          "code": 155
+        },
+        {
+          "mask": 32,
+          "code": 243
+        },
+        {
+          "mask": 64,
+          "code": 314
+        },
+        {
+          "mask": 128,
+          "code": 143
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "address": "0466",
+      "name": "Сохранённые флаги DTC · группа 2",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 0,
+        "unique": 1
+      },
+      "bits": [
+        {
+          "mask": 1,
+          "code": 433
+        },
+        {
+          "mask": 16,
+          "code": 235
+        },
+        {
+          "mask": 64,
+          "code": 442
+        },
+        {
+          "mask": 128,
+          "code": 152
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "address": "0467",
+      "name": "Сохранённые флаги DTC · группа 3",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 16,
+        "max": 16,
+        "unique": 1
+      },
+      "bits": [
+        {
+          "mask": 16,
+          "code": 521
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "address": "0468",
+      "name": "Сохранённые флаги DTC · группа 4",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 0,
+        "unique": 1
+      },
+      "bits": [
+        {
+          "mask": 2,
+          "code": 231
+        },
+        {
+          "mask": 64,
+          "code": 225
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "address": "0469",
+      "name": "Сохранённые флаги DTC · группа 5",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 0,
+        "unique": 1
+      },
+      "bits": [
+        {
+          "mask": 1,
+          "code": 432
+        },
+        {
+          "mask": 2,
+          "code": 131
+        },
+        {
+          "mask": 4,
+          "code": 132
+        },
+        {
+          "mask": 8,
+          "code": 221
+        },
+        {
+          "mask": 64,
+          "code": 223
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "address": "046A",
+      "name": "Сохранённые флаги DTC · группа 6",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 0,
+        "unique": 1
+      },
+      "bits": [
+        {
+          "mask": 2,
+          "code": 222
+        },
+        {
+          "mask": 4,
+          "code": 343
+        },
+        {
+          "mask": 16,
+          "code": 342
+        },
+        {
+          "mask": 64,
+          "code": 514
+        },
+        {
+          "mask": 128,
+          "code": 515
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "address": "046B",
+      "name": "Сохранённые флаги DTC · группа 7",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields"
+      ],
+      "evidence": [],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 0,
+        "unique": 1
+      },
+      "bits": [
+        {
+          "mask": 1,
+          "code": 524
+        },
+        {
+          "mask": 2,
+          "code": 323
+        },
+        {
+          "mask": 32,
+          "code": 144
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "address": "046C",
+      "name": "Флаги условий DTC · группа 0",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "lambda-states"
+      ],
+      "evidence": [
+        "2FB6..300A /300E..309A set paired flags and clear second bank on condition-clear; debounce/persistence not hardware verified",
+        "lambda-states: bank0 A9E1 requires BOTH stored0464.mask20 and condition046C.mask20 to reset87=0 and77:78=8000. 2EC3 monitors212 only while030F.mask08 is set."
+      ],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 32,
+        "unique": 2
+      },
+      "bits": [
+        {
+          "mask": 1,
+          "code": 112
+        },
+        {
+          "mask": 2,
+          "code": 121
+        },
+        {
+          "mask": 4,
+          "code": 122
+        },
+        {
+          "mask": 8,
+          "code": 123
+        },
+        {
+          "mask": 16,
+          "code": 513
+        },
+        {
+          "mask": 32,
+          "code": 212
+        },
+        {
+          "mask": 64,
+          "code": 113
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "address": "046D",
+      "name": "Флаги условий DTC · группа 1",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields"
+      ],
+      "evidence": [
+        "2FB6..300A /300E..309A set paired flags and clear second bank on condition-clear; debounce/persistence not hardware verified"
+      ],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 0,
+        "unique": 1
+      },
+      "bits": [
+        {
+          "mask": 1,
+          "code": 115
+        },
+        {
+          "mask": 2,
+          "code": 125
+        },
+        {
+          "mask": 16,
+          "code": 135
+        },
+        {
+          "mask": 4,
+          "code": 145
+        },
+        {
+          "mask": 8,
+          "code": 155
+        },
+        {
+          "mask": 32,
+          "code": 243
+        },
+        {
+          "mask": 64,
+          "code": 314
+        },
+        {
+          "mask": 128,
+          "code": 143
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "address": "046E",
+      "name": "Флаги условий DTC · группа 2",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields"
+      ],
+      "evidence": [
+        "2FB6..300A /300E..309A set paired flags and clear second bank on condition-clear; debounce/persistence not hardware verified"
+      ],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 0,
+        "unique": 1
+      },
+      "bits": [
+        {
+          "mask": 1,
+          "code": 433
+        },
+        {
+          "mask": 16,
+          "code": 235
+        },
+        {
+          "mask": 64,
+          "code": 442
+        },
+        {
+          "mask": 128,
+          "code": 152
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "address": "046F",
+      "name": "Флаги условий DTC · группа 3",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "lambda-states"
+      ],
+      "evidence": [
+        "2FB6..300A /300E..309A set paired flags and clear second bank on condition-clear; debounce/persistence not hardware verified",
+        "lambda-states: bank1 ACA6..AD33 tests heater output, sets046F.mask10 and after qualification0467.mask10; can clear hardware enable R206.mask04. bank0 ADCD checks046F.mask10 during state5 and enters87=8."
+      ],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 16,
+        "unique": 2
+      },
+      "bits": [
+        {
+          "mask": 16,
+          "code": 521
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "address": "0470",
+      "name": "Флаги условий DTC · группа 4",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields"
+      ],
+      "evidence": [
+        "2FB6..300A /300E..309A set paired flags and clear second bank on condition-clear; debounce/persistence not hardware verified"
+      ],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 0,
+        "unique": 1
+      },
+      "bits": [
+        {
+          "mask": 2,
+          "code": 231
+        },
+        {
+          "mask": 64,
+          "code": 225
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "address": "0471",
+      "name": "Флаги условий DTC · группа 5",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields"
+      ],
+      "evidence": [
+        "2FB6..300A /300E..309A set paired flags and clear second bank on condition-clear; debounce/persistence not hardware verified"
+      ],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 0,
+        "unique": 1
+      },
+      "bits": [
+        {
+          "mask": 1,
+          "code": 432
+        },
+        {
+          "mask": 2,
+          "code": 131
+        },
+        {
+          "mask": 4,
+          "code": 132
+        },
+        {
+          "mask": 8,
+          "code": 221
+        },
+        {
+          "mask": 64,
+          "code": 223
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "address": "0472",
+      "name": "Флаги условий DTC · группа 6",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields"
+      ],
+      "evidence": [
+        "2FB6..300A /300E..309A set paired flags and clear second bank on condition-clear; debounce/persistence not hardware verified"
+      ],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 0,
+        "unique": 1
+      },
+      "bits": [
+        {
+          "mask": 2,
+          "code": 222
+        },
+        {
+          "mask": 4,
+          "code": 343
+        },
+        {
+          "mask": 16,
+          "code": 342
+        },
+        {
+          "mask": 64,
+          "code": 514
+        },
+        {
+          "mask": 128,
+          "code": 515
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "address": "0473",
+      "name": "Флаги условий DTC · группа 7",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields"
+      ],
+      "evidence": [
+        "2FB6..300A /300E..309A set paired flags and clear second bank on condition-clear; debounce/persistence not hardware verified"
+      ],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 0,
+        "unique": 1
+      },
+      "bits": [
+        {
+          "mask": 1,
+          "code": 524
+        },
+        {
+          "mask": 2,
+          "code": 323
+        },
+        {
+          "mask": 32,
+          "code": 144
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "address": "0205",
+      "name": "Барометрическая опора",
+      "meaning_status": "mapped",
+      "scale_status": "working",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "units"
+      ],
+      "evidence": [],
+      "parameter_ids": [
+        "baro_A_kpa"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 243,
+        "max": 244,
+        "unique": 2
+      },
+      "role": "single"
+    },
+    {
+      "index": 73,
+      "address": "0070",
+      "name": "Задание ХХ",
+      "meaning_status": "mapped",
+      "scale_status": "working",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "units",
+        "idle-control"
+      ],
+      "evidence": [
+        "idle-control:target73"
+      ],
+      "parameter_ids": [
+        "idle_target_rpm"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 106,
+        "max": 107,
+        "unique": 2
+      },
+      "role": "single",
+      "observed_road": {
+        "session": "044831b4",
+        "frames": 5345,
+        "min": 106,
+        "max": 110,
+        "target_rpm": [
+          848,
+          880
+        ],
+        "table_matches": 5343
+      }
+    },
+    {
+      "index": 74,
+      "address": "0206",
+      "name": "Выученный ноль TPS",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields"
+      ],
+      "evidence": [],
+      "parameter_ids": [
+        "field_74"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 21,
+        "max": 22,
+        "unique": 2
+      },
+      "role": "single"
+    },
+    {
+      "index": 75,
+      "address": "0308",
+      "name": "Коррекция адаптации ХХ · ст. байт",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "aux-idle"
+      ],
+      "evidence": [
+        "bank1 0203(high):0204(low) ->shared0441:0442 ->bank0 0308:0309 ->75:76",
+        "Signed16, big-endian; u=256*b75+b76; value=u if u<32768 else u-65536"
+      ],
+      "parameter_ids": [
+        "idle_adaptation"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 24,
+        "max": 24,
+        "unique": 1
+      },
+      "observed_sessions": {
+        "2026-12-11-движение-044831b4": {
+          "frames": 5345,
+          "value_counts": {
+            "24": 5345
+          }
+        },
+        "2026-12-09-тест-на-машине-52388b5a": {
+          "frames": 943,
+          "value_counts": {
+            "24": 943
+          }
+        }
+      },
+      "integration_status": "research_only_pending_next_release",
+      "role": "high",
+      "compound_group": "idle_adaptation",
+      "pending_parameter_id": "idle_adaptation",
+      "interpretation_limits": [
+        "+6144 equals upper calibration limit in both downloaded ROMs; exact vehicle ROM identity is unverified.",
+        "No % valve opening, airflow, rpm or mA scale established. Do not reuse51 PWM conversion upstream.",
+        "Constant value does not show when learning occurred or prove a valve/air leak fault.",
+        "No decoded new DTC inferred from clamp or from unnamed row5.mask80 condition.",
+        "Persistence across ignition/battery disconnection not independently established; backed/adaptive RAM is not proof of EEPROM."
+      ]
+    },
+    {
+      "index": 76,
+      "address": "0309",
+      "name": "Коррекция адаптации ХХ · мл. байт",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "aux-idle"
+      ],
+      "evidence": [
+        "bank1 0203(high):0204(low) ->shared0441:0442 ->bank0 0308:0309 ->75:76",
+        "Signed16, big-endian; u=256*b75+b76; value=u if u<32768 else u-65536"
+      ],
+      "parameter_ids": [
+        "idle_adaptation"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 0,
+        "unique": 1
+      },
+      "observed_sessions": {
+        "2026-12-11-движение-044831b4": {
+          "frames": 5345,
+          "value_counts": {
+            "0": 5345
+          }
+        },
+        "2026-12-09-тест-на-машине-52388b5a": {
+          "frames": 943,
+          "value_counts": {
+            "0": 943
+          }
+        }
+      },
+      "integration_status": "research_only_pending_next_release",
+      "role": "low",
+      "compound_group": "idle_adaptation",
+      "pending_parameter_id": "idle_adaptation",
+      "interpretation_limits": [
+        "+6144 equals upper calibration limit in both downloaded ROMs; exact vehicle ROM identity is unverified.",
+        "No % valve opening, airflow, rpm or mA scale established. Do not reuse51 PWM conversion upstream.",
+        "Constant value does not show when learning occurred or prove a valve/air leak fault.",
+        "No decoded new DTC inferred from clamp or from unnamed row5.mask80 condition.",
+        "Persistence across ignition/battery disconnection not independently established; backed/adaptive RAM is not proof of EEPROM."
+      ]
+    },
+    {
+      "index": 77,
+      "address": "009D",
+      "name": "Регулятор лямбды · старший байт",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "control-groups"
+      ],
+      "evidence": [
+        "93BB..945A updates R157:R158 based on lambda comparator; AB5A initializes8000; 9B04/9B1A F598 semantics unresolved",
+        "control-groups:77/78"
+      ],
+      "parameter_ids": [
+        "lambda_regulator"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 128,
+        "max": 255,
+        "unique": 49
+      },
+      "role": "high"
+    },
+    {
+      "index": 78,
+      "address": "009E",
+      "name": "Регулятор лямбды · младший байт",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "control-groups"
+      ],
+      "evidence": [
+        "93BB..945A updates R157:R158 based on lambda comparator; AB5A initializes8000; 9B04/9B1A F598 semantics unresolved",
+        "control-groups:77/78"
+      ],
+      "parameter_ids": [
+        "lambda_regulator"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 255,
+        "unique": 10
+      },
+      "role": "low"
+    },
+    {
+      "index": 79,
+      "address": "0204",
+      "name": "Аддитивная адаптация смеси",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "control-groups"
+      ],
+      "evidence": [
+        "control-groups:79/80"
+      ],
+      "parameter_ids": [
+        "additive_adaptation"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 128,
+        "max": 128,
+        "unique": 1
+      },
+      "role": "single"
+    },
+    {
+      "index": 80,
+      "address": "0203",
+      "name": "Мультипликативная адаптация смеси",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "control-groups"
+      ],
+      "evidence": [
+        "control-groups:79/80"
+      ],
+      "parameter_ids": [
+        "multiplicative_adaptation"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 128,
+        "max": 128,
+        "unique": 1
+      },
+      "role": "single"
+    },
+    {
+      "index": 81,
+      "address": "009F",
+      "name": "Состояние обучения смеси",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields"
+      ],
+      "evidence": [],
+      "parameter_ids": [
+        "field_81"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 0,
+        "unique": 1
+      },
+      "role": "single"
+    },
+    {
+      "index": 82,
+      "address": "0209",
+      "name": "Выбор карты / режима",
+      "meaning_status": "partial_state",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields"
+      ],
+      "evidence": [],
+      "parameter_ids": [
+        "field_82"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 1,
+        "unique": 2
+      },
+      "role": "single"
+    },
+    {
+      "index": 83,
+      "address": "00B1",
+      "name": "Топливная стратегия",
+      "meaning_status": "mapped_states",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "engine-states"
+      ],
+      "evidence": [
+        "ROM407B: B727..B806, B8CF..B8DC (47); B0B3..B5D5 (88); 9DB1..A2DE (83/84). 412C: same state numbers and key writes at +0x18; different table/internal RAM addresses.",
+        "Road044831b4: 5345 frames; transitions are sampled, not necessarily atomic."
+      ],
+      "parameter_ids": [
+        "field_83"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 6,
+        "unique": 5
+      },
+      "role": "single",
+      "observed_road": {
+        "session": "044831b4",
+        "states": {
+          "0": {
+            "frames": 27,
+            "moving": 0,
+            "zero_injection_running": 0,
+            "rpm_range": [
+              0,
+              0
+            ],
+            "flag47": {
+              "1": 27
+            }
+          },
+          "1": {
+            "frames": 1,
+            "moving": 0,
+            "zero_injection_running": 0,
+            "rpm_range": [
+              0,
+              0
+            ],
+            "flag47": {
+              "1": 1
+            }
+          },
+          "4": {
+            "frames": 5055,
+            "moving": 3424,
+            "zero_injection_running": 7,
+            "rpm_range": [
+              384,
+              3072
+            ],
+            "flag47": {
+              "0": 2149,
+              "1": 2900,
+              "2": 6
+            }
+          },
+          "5": {
+            "frames": 253,
+            "moving": 251,
+            "zero_injection_running": 144,
+            "rpm_range": [
+              1184,
+              2976
+            ],
+            "flag47": {
+              "0": 1,
+              "1": 252
+            }
+          },
+          "6": {
+            "frames": 9,
+            "moving": 9,
+            "zero_injection_running": 5,
+            "rpm_range": [
+              1216,
+              2048
+            ],
+            "flag47": {
+              "1": 9
+            }
+          }
+        }
+      },
+      "values": {
+        "0": "ожидание запуска",
+        "1": "пусковая подача",
+        "2": "переход после запуска",
+        "3": "завершение пускового режима",
+        "4": "обычная работа",
+        "5": "отключение подачи при сбросе газа",
+        "6": "восстановление подачи",
+        "7": "восстановление после ограничения",
+        "8": "ограничение оборотов"
+      }
+    },
+    {
+      "index": 84,
+      "address": "00A0",
+      "name": "Подача топлива",
+      "meaning_status": "mapped_states",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "engine-states"
+      ],
+      "evidence": [
+        "ROM407B: B727..B806, B8CF..B8DC (47); B0B3..B5D5 (88); 9DB1..A2DE (83/84). 412C: same state numbers and key writes at +0x18; different table/internal RAM addresses.",
+        "Road044831b4: 5345 frames; transitions are sampled, not necessarily atomic."
+      ],
+      "parameter_ids": [
+        "field_84"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 6,
+        "unique": 5
+      },
+      "role": "single",
+      "observed_road": {
+        "session": "044831b4",
+        "states": {
+          "0": {
+            "frames": 27,
+            "moving": 0,
+            "zero_injection_running": 0,
+            "rpm_range": [
+              0,
+              0
+            ],
+            "flag47": {
+              "1": 27
+            }
+          },
+          "1": {
+            "frames": 1,
+            "moving": 0,
+            "zero_injection_running": 0,
+            "rpm_range": [
+              0,
+              0
+            ],
+            "flag47": {
+              "1": 1
+            }
+          },
+          "3": {
+            "frames": 5055,
+            "moving": 3424,
+            "zero_injection_running": 7,
+            "rpm_range": [
+              384,
+              3072
+            ],
+            "flag47": {
+              "0": 2149,
+              "1": 2900,
+              "2": 6
+            }
+          },
+          "5": {
+            "frames": 10,
+            "moving": 10,
+            "zero_injection_running": 5,
+            "rpm_range": [
+              1216,
+              2048
+            ],
+            "flag47": {
+              "1": 10
+            }
+          },
+          "6": {
+            "frames": 252,
+            "moving": 250,
+            "zero_injection_running": 144,
+            "rpm_range": [
+              1184,
+              2976
+            ],
+            "flag47": {
+              "0": 1,
+              "1": 251
+            }
+          }
+        }
+      },
+      "values": {
+        "0": "ожидание запуска",
+        "1": "пусковой впрыск",
+        "2": "переход после запуска",
+        "3": "обычный впрыск",
+        "4": "впрыск отключён",
+        "5": "возобновление впрыска",
+        "6": "поэтапное отключение впрыска"
+      }
+    },
+    {
+      "index": 85,
+      "address": "00E0",
+      "name": "Резервное служебное поле",
+      "meaning_status": "working_reserved",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "aux-idle"
+      ],
+      "evidence": [
+        "Address present in both92-word TX tables; startup clear includesE0; no direct runtime reference or adjacent-word write found in decoded bank0 listing;6288 zeros."
+      ],
+      "parameter_ids": [],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 0,
+        "unique": 1
+      },
+      "observed_sessions": {
+        "2026-12-11-движение-044831b4": {
+          "frames": 5345,
+          "value_counts": {
+            "0": 5345
+          }
+        },
+        "2026-12-09-тест-на-машине-52388b5a": {
+          "frames": 943,
+          "value_counts": {
+            "0": 943
+          }
+        }
+      },
+      "integration_status": "research_only_pending_next_release",
+      "role": "single",
+      "interpretation_limits": [
+        "Not a proven impossible-to-change constant. Indirect/opaque writes and other firmware variants remain possible. Preserve RAW85; no engine state assigned."
+      ]
+    },
+    {
+      "index": 86,
+      "address": "00BB",
+      "name": "Код внутреннего состояния",
+      "meaning_status": "partial_state",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields"
+      ],
+      "evidence": [],
+      "parameter_ids": [
+        "field_86"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 1,
+        "max": 2,
+        "unique": 2
+      },
+      "role": "single"
+    },
+    {
+      "index": 87,
+      "address": "00BC",
+      "name": "Лямбда-регулирование",
+      "meaning_status": "mapped_states",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "lambda-states"
+      ],
+      "evidence": [
+        "bank0 A989..AEC2: eleven-state dispatch;93BB closed-loop control,918E full-load open-loop path;both ROMs have same state writes.",
+        "212 BOTH stored+condition disables state to0;521 condition can take state5 to8;state8 also has other entries."
+      ],
+      "parameter_ids": [
+        "field_87"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 5,
+        "unique": 3
+      },
+      "role": "single",
+      "values": {
+        "0": "регулирование выключено",
+        "1": "ожидание прогрева и разрешения",
+        "2": "полная нагрузка до регулирования",
+        "3": "полная нагрузка после регулирования",
+        "4": "полная нагрузка из резервного режима",
+        "5": "регулирование по лямбде",
+        "6": "пауза при малой нагрузке",
+        "7": "пауза при отсечке топлива",
+        "8": "резервный режим без лямбда-коррекции",
+        "9": "задержка после отсечки",
+        "10": "пауза при высоких оборотах"
+      },
+      "interpretation_limits": [
+        "87=8 has several entries (regulator-limit timers or heater521), not a unique code521 indicator.",
+        "87=0 also occurs before start or for other blocking faults, not a unique code212 indicator.",
+        "No condition212 in road data is not proof of a healthy sensor: the212 test is gated by enabled regulation.",
+        "ROM admission to5 checks0313.mask40; byte54 never captured withmask40 in either recording. Exact admission timing/vehicle variant unresolved; do not synthesize this flag.",
+        "35/36 engineering units and full16-bit command52 remain unknown; no amperes, ohms or PWM percentages assigned.",
+        "States2,3,6,7,9,10 derived fromROM paths, not observed in these two recordings.",
+        "State names are working interpretations; same state writes verified in407B/412C, full ECU ROM identity not established."
+      ],
+      "observed_sessions": {
+        "2026-12-11-движение-044831b4": {
+          "0": {
+            "frames": 28,
+            "feedback35_36_range": [
+              3767,
+              3858
+            ],
+            "command52_counts": {
+              "0": 27,
+              "255": 1
+            },
+            "regulator77_78_range": [
+              32768,
+              32768
+            ],
+            "condition212": 0,
+            "condition521": 0
+          },
+          "1": {
+            "frames": 252,
+            "feedback35_36_range": [
+              3185,
+              3858
+            ],
+            "command52_counts": {
+              "255": 252
+            },
+            "regulator77_78_range": [
+              32768,
+              32768
+            ],
+            "condition212": 0,
+            "condition521": 19
+          },
+          "4": {
+            "frames": 6,
+            "feedback35_36_range": [
+              3740,
+              3746
+            ],
+            "command52_counts": {
+              "0": 6
+            },
+            "regulator77_78_range": [
+              33792,
+              39680
+            ],
+            "condition212": 0,
+            "condition521": 0
+          },
+          "8": {
+            "frames": 5059,
+            "feedback35_36_range": [
+              3200,
+              3767
+            ],
+            "command52_counts": {
+              "255": 5059
+            },
+            "regulator77_78_range": [
+              32768,
+              32768
+            ],
+            "condition212": 0,
+            "condition521": 409
+          }
+        },
+        "2026-12-09-тест-на-машине-52388b5a": {
+          "0": {
+            "frames": 689,
+            "feedback35_36_range": [
+              2853,
+              3822
+            ],
+            "command52_counts": {
+              "0": 494,
+              "255": 195
+            },
+            "regulator77_78_range": [
+              32768,
+              32768
+            ],
+            "condition212": 194,
+            "condition521": 0
+          },
+          "1": {
+            "frames": 86,
+            "feedback35_36_range": [
+              3733,
+              3794
+            ],
+            "command52_counts": {
+              "255": 86
+            },
+            "regulator77_78_range": [
+              32768,
+              32768
+            ],
+            "condition212": 0,
+            "condition521": 14
+          },
+          "5": {
+            "frames": 168,
+            "feedback35_36_range": [
+              3733,
+              3740
+            ],
+            "command52_counts": {
+              "255": 168
+            },
+            "regulator77_78_range": [
+              34312,
+              65535
+            ],
+            "condition212": 0,
+            "condition521": 0
+          }
+        }
+      }
+    },
+    {
+      "index": 88,
+      "address": "00BE",
+      "name": "Режим двигателя",
+      "meaning_status": "mapped_states",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields",
+        "engine-states"
+      ],
+      "evidence": [
+        "ROM407B: B727..B806, B8CF..B8DC (47); B0B3..B5D5 (88); 9DB1..A2DE (83/84). 412C: same state numbers and key writes at +0x18; different table/internal RAM addresses.",
+        "Road044831b4: 5345 frames; transitions are sampled, not necessarily atomic."
+      ],
+      "parameter_ids": [
+        "field_88"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 6,
+        "unique": 4
+      },
+      "role": "single",
+      "observed_road": {
+        "session": "044831b4",
+        "states": {
+          "0": {
+            "frames": 27,
+            "moving": 0,
+            "zero_injection_running": 0,
+            "rpm_range": [
+              0,
+              0
+            ],
+            "flag47": {
+              "1": 27
+            }
+          },
+          "1": {
+            "frames": 1,
+            "moving": 0,
+            "zero_injection_running": 0,
+            "rpm_range": [
+              0,
+              0
+            ],
+            "flag47": {
+              "1": 1
+            }
+          },
+          "2": {
+            "frames": 142,
+            "moving": 142,
+            "zero_injection_running": 0,
+            "rpm_range": [
+              1312,
+              3072
+            ],
+            "flag47": {
+              "0": 24,
+              "1": 118
+            }
+          },
+          "3": {
+            "frames": 2156,
+            "moving": 2075,
+            "zero_injection_running": 8,
+            "rpm_range": [
+              512,
+              3008
+            ],
+            "flag47": {
+              "0": 2117,
+              "1": 33,
+              "2": 6
+            }
+          },
+          "5": {
+            "frames": 254,
+            "moving": 252,
+            "zero_injection_running": 143,
+            "rpm_range": [
+              1184,
+              2976
+            ],
+            "flag47": {
+              "0": 1,
+              "1": 253
+            }
+          },
+          "6": {
+            "frames": 2765,
+            "moving": 1215,
+            "zero_injection_running": 5,
+            "rpm_range": [
+              384,
+              1504
+            ],
+            "flag47": {
+              "0": 8,
+              "1": 2757
+            }
+          }
+        }
+      },
+      "values": {
+        "0": "ожидание запуска",
+        "1": "запуск",
+        "2": "задержка перед отсечкой",
+        "3": "работа с открытым дросселем",
+        "4": "ограничение оборотов",
+        "5": "сброс газа / отсечка",
+        "6": "регулирование холостого хода"
+      }
+    },
+    {
+      "index": 89,
+      "address": "0208",
+      "name": "Состояние стартового обогащения",
+      "meaning_status": "partial_state",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields"
+      ],
+      "evidence": [],
+      "parameter_ids": [
+        "field_89"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 3,
+        "unique": 2
+      },
+      "role": "single"
+    },
+    {
+      "index": 90,
+      "address": "00C6",
+      "name": "Состояние вентилятора",
+      "meaning_status": "mapped",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "fan-fields"
+      ],
+      "evidence": [
+        "fan-fields:90"
+      ],
+      "parameter_ids": [
+        "fan_state"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 1,
+        "max": 1,
+        "unique": 1
+      },
+      "role": "single",
+      "road_observed": {
+        "session": "044831b4",
+        "values": [
+          1,
+          2
+        ]
+      },
+      "value_labels": {
+        "1": "ожидание",
+        "2": "малая скорость",
+        "4": "высокая скорость"
+      },
+      "variant_notes": {
+        "vehicle": "1/2 observed; agrees with412C numbering; exact ROM unknown",
+        "S103955407B": "low_speed=3; state2 intermediate",
+        "S103955412C": "low_speed=2; state3 intermediate",
+        "high_speed": "state4 in both ROMs, not observed in road log"
+      }
+    },
+    {
+      "index": 91,
+      "address": "00A1",
+      "name": "Код внутреннего состояния",
+      "meaning_status": "partial_state",
+      "scale_status": "raw",
+      "source_refs": [
+        "rom-map",
+        "deep-fields"
+      ],
+      "evidence": [],
+      "parameter_ids": [
+        "field_91"
+      ],
+      "observed": {
+        "session": "52388b5a",
+        "min": 0,
+        "max": 2,
+        "unique": 2
+      },
+      "role": "single"
+    }
+  ],
+  "parameters": [
+    {
+      "id": "rpm",
+      "name": "Обороты",
+      "indices": [
+        38
+      ],
+      "encoding": "u8",
+      "display": "engineering",
+      "unit": "об/мин",
+      "format": "F0",
+      "conversion": {
+        "factor": 32,
+        "offset": 0,
+        "expression": "b38*32",
+        "status": "working"
+      },
+      "substitution_index": -1,
+      "source_refs": [
+        "units"
+      ],
+      "open_questions": [
+        "Физическая шкала остаётся рабочей; пересматривать при новых данных."
+      ]
+    },
+    {
+      "id": "idle_target_rpm",
+      "name": "Задание ХХ",
+      "indices": [
+        73
+      ],
+      "encoding": "u8",
+      "display": "engineering",
+      "unit": "об/мин",
+      "format": "F0",
+      "conversion": {
+        "factor": 8,
+        "offset": 0,
+        "expression": "b73*8",
+        "status": "working"
+      },
+      "substitution_index": -1,
+      "source_refs": [
+        "units",
+        "idle-control"
+      ],
+      "open_questions": [
+        "Exact flag meanings of all minimum-selection branches not assigned. Two edge mismatches may reflect asynchronous state/sampling; no asserted root cause. TI base ISA RR/RL are circular rotations, so bank0 RR/RR must NOT be presented as exact division by4, nor bank1 RL/RLC as exact multiplication by8 without checking wrapped bits/derivative ISA. Scale remains a working physical conversion, independently supported by observations."
+      ],
+      "evidence": {
+        "name": "Задание ХХ",
+        "formula": "b73*8",
+        "unit": "об/мин",
+        "path": "bank0 B6C9: select8B42/8B4B by0313.bit08; R97(coolant)*8 ->24BC interpolation ->R113; max(table,minimum8383..8386 selected by030F/00E7 flags) ->R112 ->payload73/shared041E ->bank1 R89.",
+        "scale_evidence": "Existing8rpm/count working scale agrees with idle recordings and coolant schedule. Bank1 90F2..9104 applies three RL/RLC operations to R89 then subtracts fine RPM wordR82:R83. This is near an8x scale, not a newly proven exact instruction-level formula.",
+        "interpolation_model": "round-half-up linear table using coolant_raw/32, max106. F5 A9 interpolation details inferred; 5343/5345 exact road frames, remaining2 differ1step at target transitions.",
+        "semantics": "Scheduled idle-speed reference, not measured RPM and not a demand that actual RPM follow it at open throttle. Same table and minima in both ROMs.",
+        "unknown": "Exact flag meanings of all minimum-selection branches not assigned. Two edge mismatches may reflect asynchronous state/sampling; no asserted root cause. TI base ISA RR/RL are circular rotations, so bank0 RR/RR must NOT be presented as exact division by4, nor bank1 RL/RLC as exact multiplication by8 without checking wrapped bits/derivative ISA. Scale remains a working physical conversion, independently supported by observations."
+      }
+    },
+    {
+      "id": "battery_v",
+      "name": "Питание",
+      "indices": [
+        29
+      ],
+      "encoding": "u8",
+      "display": "engineering",
+      "unit": "В",
+      "format": "F2",
+      "conversion": {
+        "factor": 0.03125,
+        "offset": 8,
+        "expression": "8+b29/32",
+        "status": "working"
+      },
+      "substitution_index": -1,
+      "source_refs": [
+        "units"
+      ],
+      "open_questions": [
+        "Физическая шкала остаётся рабочей; пересматривать при новых данных."
+      ]
+    },
+    {
+      "id": "inject_ms",
+      "name": "Команда впрыска",
+      "indices": [
+        48,
+        49
+      ],
+      "encoding": "u16_be",
+      "display": "engineering",
+      "unit": "мс",
+      "format": "F2",
+      "conversion": {
+        "factor": 0.004,
+        "offset": 0,
+        "expression": "(256*b48+b49)*0.004",
+        "status": "working"
+      },
+      "substitution_index": -1,
+      "source_refs": [
+        "units"
+      ],
+      "open_questions": [
+        "Физическая шкала остаётся рабочей; пересматривать при новых данных."
+      ]
+    },
+    {
+      "id": "ignition_deg",
+      "name": "УОЗ · расчёт ЭБУ",
+      "indices": [
+        50
+      ],
+      "encoding": "s8",
+      "display": "engineering",
+      "unit": "°",
+      "format": "F0",
+      "conversion": {
+        "factor": 1,
+        "offset": 0,
+        "expression": "signed8(b50)",
+        "status": "working"
+      },
+      "substitution_index": -1,
+      "source_refs": [
+        "units",
+        "knock-ignition"
+      ],
+      "open_questions": [
+        "Working scale signed8(b50) degrees retained; no timing-light reference. Exact vehicle ROM not identified.",
+        "Selected corrected command precedes downstream mode overrides; cannot isolate knock retard from total angle."
+      ],
+      "evidence": {
+        "payload": 50,
+        "formula": "signed8(b50)",
+        "units": "degrees",
+        "path": "normal branch2D0D CALL295A ->2968 CALL2240 ->0509/050A added to other corrections->050B/050C;2018 reads map83C4 minus10h, subtracts050B/C and applies bounds;2D7E R99 ->B9A3 shared043E ->bank0 D6EE R122 ->payload50.",
+        "meaning": "Selected ECU calculated ignition command. Normal calculation includes knock corrections. Other operating modes use other branches. Not an isolated base map, not isolated retard, not a measurement of spark timing.",
+        "downstream": "B74E CALL2AFC precedes A884 and25FA/33F1/585D. A884..A92B has additional mode overrides. Therefore this published snapshot is not guaranteed final hardware spark timing in every mode.",
+        "scale_status": "Existing working 1degree per signed count retained; this task establishes data flow, not a new physical timing measurement."
+      }
+    },
+    {
+      "id": "coolant_c",
+      "name": "Температура ОЖ",
+      "indices": [
+        30
+      ],
+      "encoding": "u8",
+      "display": "engineering",
+      "unit": "°C",
+      "format": "F1",
+      "conversion": {
+        "factor": 0.625,
+        "offset": -40,
+        "expression": "b30*0.625-40",
+        "status": "working"
+      },
+      "substitution_index": 30,
+      "source_refs": [
+        "units"
+      ],
+      "open_questions": [
+        "Физическая шкала остаётся рабочей; пересматривать при новых данных."
+      ]
+    },
+    {
+      "id": "intake_c",
+      "name": "Температура воздуха",
+      "indices": [
+        31
+      ],
+      "encoding": "u8",
+      "display": "engineering",
+      "unit": "°C",
+      "format": "F1",
+      "conversion": {
+        "factor": 0.625,
+        "offset": -40,
+        "expression": "b31*0.625-40",
+        "status": "working"
+      },
+      "substitution_index": 31,
+      "source_refs": [
+        "units"
+      ],
+      "open_questions": [
+        "Физическая шкала остаётся рабочей; пересматривать при новых данных."
+      ]
+    },
+    {
+      "id": "ecu_temp_c",
+      "name": "Температура ЭБУ",
+      "indices": [
+        37
+      ],
+      "encoding": "u8",
+      "display": "engineering",
+      "unit": "°C",
+      "format": "F1",
+      "conversion": {
+        "factor": 0.625,
+        "offset": -40,
+        "expression": "b37*0.625-40",
+        "status": "working"
+      },
+      "substitution_index": -1,
+      "source_refs": [
+        "units"
+      ],
+      "open_questions": [
+        "Физическая шкала остаётся рабочей; пересматривать при новых данных."
+      ]
+    },
+    {
+      "id": "map_A_kpa",
+      "name": "Давление впуска",
+      "indices": [
+        28
+      ],
+      "encoding": "u8",
+      "display": "engineering",
+      "unit": "кПа абс.",
+      "format": "F1",
+      "conversion": {
+        "factor": 0.3625,
+        "offset": 10.3,
+        "expression": "b28*0.3625+10.3",
+        "status": "working"
+      },
+      "substitution_index": -1,
+      "source_refs": [
+        "units"
+      ],
+      "open_questions": [
+        "Физическая шкала остаётся рабочей; пересматривать при новых данных."
+      ]
+    },
+    {
+      "id": "baro_A_kpa",
+      "name": "Атмосферная опора",
+      "indices": [
+        72
+      ],
+      "encoding": "u8",
+      "display": "engineering",
+      "unit": "кПа абс.",
+      "format": "F1",
+      "conversion": {
+        "factor": 0.3625,
+        "offset": 10.3,
+        "expression": "b72*0.3625+10.3",
+        "status": "working"
+      },
+      "substitution_index": -1,
+      "source_refs": [
+        "units"
+      ],
+      "open_questions": [
+        "Физическая шкала остаётся рабочей; пересматривать при новых данных."
+      ]
+    },
+    {
+      "id": "tps_signal_v",
+      "name": "Сигнал дросселя",
+      "indices": [
+        32
+      ],
+      "encoding": "u8",
+      "display": "engineering",
+      "unit": "В",
+      "format": "F2",
+      "conversion": {
+        "factor": 0.01953125,
+        "offset": 0.09765625,
+        "expression": "(b32+5)*5/256",
+        "status": "working"
+      },
+      "substitution_index": 32,
+      "source_refs": [
+        "units"
+      ],
+      "open_questions": [
+        "Физическая шкала остаётся рабочей; пересматривать при новых данных."
+      ]
+    },
+    {
+      "id": "lambda_signal_v",
+      "name": "Сигнал лямбды",
+      "indices": [
+        33
+      ],
+      "encoding": "u8",
+      "display": "engineering",
+      "unit": "В",
+      "format": "F2",
+      "conversion": {
+        "factor": 0.01953125,
+        "offset": 0,
+        "expression": "b33*5/256",
+        "status": "working"
+      },
+      "substitution_index": -1,
+      "source_refs": [
+        "units"
+      ],
+      "open_questions": [
+        "Физическая шкала остаётся рабочей; пересматривать при новых данных."
+      ]
+    },
+    {
+      "id": "heater_feedback",
+      "name": "Контроль подогрева лямбды",
+      "indices": [
+        35,
+        36
+      ],
+      "encoding": "u16_be",
+      "display": "raw",
+      "unit": "raw16",
+      "format": "F0",
+      "conversion": null,
+      "source_refs": [
+        "control-groups",
+        "lambda-states"
+      ],
+      "research_group": "52",
+      "evidence": {
+        "label": "HO2S preheater PWM command high byte",
+        "source": "bank1 R103:R104",
+        "timer": "01A4",
+        "compare": "01A0 low word at 01A2",
+        "pin": "OP3",
+        "factor": 32,
+        "feedback": "bank1 R101:R102 -> payload35:36",
+        "evidence": "51AD..526C; A55F..A738; B579..B5B7; B99B..B9AB; B2A7 enable R206 bit04; ACA6..AD33 sets DTC521 and clears same enable.",
+        "unknown": "Feedback35:36 engineering units unresolved. Command can stay high with hardware output disabled; it is not heater current."
+      },
+      "open_questions": [
+        "Feedback35:36 engineering units unresolved. Command can stay high with hardware output disabled; it is not heater current."
+      ],
+      "interpretation_limits": [
+        "87 and DTC521 do not prove actual heater current. Command52 is high byte only; hardware output enable can be cleared independently."
+      ]
+    },
+    {
+      "id": "knock_0",
+      "name": "Детонация · уровень канала 0",
+      "indices": [
+        42
+      ],
+      "encoding": "u8",
+      "display": "raw",
+      "unit": "raw",
+      "format": "F0",
+      "conversion": null,
+      "source_refs": [
+        "control-groups",
+        "knock-ignition"
+      ],
+      "research_group": "42/43",
+      "evidence": {
+        "signal": {
+          "payload": [
+            42,
+            43
+          ],
+          "bank1_ram": [
+            "051F",
+            "0523"
+          ],
+          "internal_indices": [
+            0,
+            4
+          ],
+          "producer": "0309:030A divided by per-channel normalizer0524[index] -> R187 -> 051F[index] (407B). 412C uses R193.",
+          "detector": "407B 9ED4..9F24: gated by R74/812D, R73/812E, R86/8016; lookup8D24, subtract/saturate, lookup8D35 multiply/round, compare with adaptive referenceR191. R139.bit0 is the decision; a nonzero sample is not a decision.",
+          "reference": "9E93..9ED3 updates 0529+2*index word, using 8288 or filtered sample; channel normalizers and reference differ.",
+          "units": "dimensionless normalized raw level; no volts/degrees conversion established",
+          "physical_assignment": "Internal indices0/4 are not established cylinder1/5 or front/rear sensors. RingA9CC=[4,0,1,2,3],A9D1=[1,2,3,4,0]."
+        },
+        "correction_path": {
+          "fast": "051A..051E, 2FC5..2FFC: eventR139.bit0 adds812F, capped8131; timer8130 controls decay by1.",
+          "slow": "0206..020A, 2FFD..3047: event plusR139.bit1 increments1 capped8134; timer8132 and load-distance8133 control decay.",
+          "working_angle_units": "407B fast step3, fast cap6; slow cap6. These are internal calibration values, not observed trip retard or a universal total-retard limit.",
+          "selection": "2240->225F selects two successive channel indices. 227A loads051A[index]; withR139.bit1, adds0206[index]. 4F42 validity path may substitute8127+045B. Results->0509/050A.",
+          "telemetry_limit": "No isolated retard accumulator, detector decision or full adaptive reference is identified in the92-byte payload. The two signal levels and combined angle cannot recover per-cylinder retard."
+        }
+      },
+      "open_questions": [
+        "Physical cylinder assignment and electrical units remain unestablished.",
+        "Separate detector decision and per-cylinder retard are not identified in the92-byte stream; never derive a knock alarm or retard degrees from level alone."
+      ]
+    },
+    {
+      "id": "knock_4",
+      "name": "Детонация · уровень канала 4",
+      "indices": [
+        43
+      ],
+      "encoding": "u8",
+      "display": "raw",
+      "unit": "raw",
+      "format": "F0",
+      "conversion": null,
+      "source_refs": [
+        "control-groups",
+        "knock-ignition"
+      ],
+      "research_group": "42/43",
+      "evidence": {
+        "signal": {
+          "payload": [
+            42,
+            43
+          ],
+          "bank1_ram": [
+            "051F",
+            "0523"
+          ],
+          "internal_indices": [
+            0,
+            4
+          ],
+          "producer": "0309:030A divided by per-channel normalizer0524[index] -> R187 -> 051F[index] (407B). 412C uses R193.",
+          "detector": "407B 9ED4..9F24: gated by R74/812D, R73/812E, R86/8016; lookup8D24, subtract/saturate, lookup8D35 multiply/round, compare with adaptive referenceR191. R139.bit0 is the decision; a nonzero sample is not a decision.",
+          "reference": "9E93..9ED3 updates 0529+2*index word, using 8288 or filtered sample; channel normalizers and reference differ.",
+          "units": "dimensionless normalized raw level; no volts/degrees conversion established",
+          "physical_assignment": "Internal indices0/4 are not established cylinder1/5 or front/rear sensors. RingA9CC=[4,0,1,2,3],A9D1=[1,2,3,4,0]."
+        },
+        "correction_path": {
+          "fast": "051A..051E, 2FC5..2FFC: eventR139.bit0 adds812F, capped8131; timer8130 controls decay by1.",
+          "slow": "0206..020A, 2FFD..3047: event plusR139.bit1 increments1 capped8134; timer8132 and load-distance8133 control decay.",
+          "working_angle_units": "407B fast step3, fast cap6; slow cap6. These are internal calibration values, not observed trip retard or a universal total-retard limit.",
+          "selection": "2240->225F selects two successive channel indices. 227A loads051A[index]; withR139.bit1, adds0206[index]. 4F42 validity path may substitute8127+045B. Results->0509/050A.",
+          "telemetry_limit": "No isolated retard accumulator, detector decision or full adaptive reference is identified in the92-byte payload. The two signal levels and combined angle cannot recover per-cylinder retard."
+        }
+      },
+      "open_questions": [
+        "Physical cylinder assignment and electrical units remain unestablished.",
+        "Separate detector decision and per-cylinder retard are not identified in the92-byte stream; never derive a knock alarm or retard degrees from level alone."
+      ]
+    },
+    {
+      "id": "iac_command",
+      "name": "Клапан ХХ · команда",
+      "indices": [
+        51
+      ],
+      "encoding": "u16_high_only",
+      "display": "raw",
+      "unit": "raw",
+      "format": "F0",
+      "conversion": null,
+      "source_refs": [
+        "control-groups",
+        "control-low-bytes",
+        "idle-control"
+      ],
+      "research_group": "51",
+      "evidence": {
+        "label": "IAC valve PWM command high byte",
+        "source": "bank1 030D:030E",
+        "timer": "0190",
+        "compare": "018C low word at 018E",
+        "pin": "OP7",
+        "scale_instruction": "F5 98",
+        "factor": 10,
+        "raw_high_limit": 243,
+        "limit_rom": "83B1=F3",
+        "evidence": "3091..316B; B4DB..B525; B9C3..B9CC; PACT init 5431; B2B9 enable R206 bit40; 54B3..556B fault 223 clears same enable.",
+        "unknown": "Connector waveform and absolute PWM frequency not measured.",
+        "idle_control": {
+          "name": "Клапан ХХ · ШИМ-команда",
+          "unit": "%",
+          "planned_formula": "b51*1000/2562",
+          "factor": 0.39032006245121,
+          "offset": 0,
+          "format": "F1",
+          "representation": "Approximation from transmitted high byte, not reconstruction of a16-bit command. Raw51 and missing-low status remain.",
+          "path": "bank1 9080/90E5: rotation-scaled targetR89 minus fine RPM enters bounded integral050F:0510;951F sums operating-mode corrections into054D:054E.3091 feedback/enable and limiter ->030D:030E. B4F3 scales word*10/256, rounds, forces compare>=2 ->PACT018E:018F.030D high ->shared045D ->bank0 030A ->payload51.",
+          "pwm": "PACT0190 virtual maximum2560 ->period2562 ticks;018C OP7 sets at zero, clears on compare. Percent estimate=100*(10*high)/2562. No normalization by observed243 cap.",
+          "quantization_bound_percentage_points": 0.39032006245121,
+          "max_command_word": "F332",
+          "max_high": 243,
+          "limitations": [
+            "F5 98 8x16->24-bit/high-word semantics inferred consistently from PWM scaling and code, not independently documented in base TI ISA.",
+            "Unknown low byte contributes under0.4 percentage points, including rounding bounds. Never take52 as low byte.",
+            "Output enableR206.bit40 and DTC223 can inhibit physical pin independently;0 has minimum compare2 when enabled. This is command, not measured duty at connector.",
+            "No valve position, airflow, current in amperes, absolute PWM frequency or pulse milliseconds established. No physical valve linearity assumed."
+          ],
+          "relationship": "73 drives the speed regulator;51 is the downstream PWM control after corrections and electrical feedback. Same target can require different51 with temperature/load/operating mode."
+        }
+      },
+      "open_questions": [
+        "Electrical output enable and physical valve response are separate from command. No position,flow,current orfrequency conversion established.",
+        "F5 98 8x16->24-bit/high-word semantics inferred consistently from PWM scaling and code, not independently documented in base TI ISA.",
+        "Unknown low byte contributes under0.4 percentage points, including rounding bounds. Never take52 as low byte.",
+        "Output enableR206.bit40 and DTC223 can inhibit physical pin independently;0 has minimum compare2 when enabled. This is command, not measured duty at connector.",
+        "No valve position, airflow, current in amperes, absolute PWM frequency or pulse milliseconds established. No physical valve linearity assumed."
+      ],
+      "missing_low_byte": true,
+      "low_byte_index": null,
+      "storage_path": {
+        "id": "iac_command",
+        "index": 51,
+        "name": "Клапан ХХ",
+        "producer_bank": 1,
+        "producer_word": [
+          "030D",
+          "030E"
+        ],
+        "shared_word": [
+          "045D",
+          "045E"
+        ],
+        "uart_bank": 0,
+        "uart_word": [
+          "030A",
+          "030B"
+        ]
+      },
+      "stream_selection": {
+        "transmitted_address": "030A",
+        "omitted_low_address": "030B",
+        "low_byte_payload_index": null,
+        "checked_roms": [
+          "S103955407B",
+          "S103955412C"
+        ],
+        "tx_table_address": "27F1",
+        "fixed_payload_size": 92,
+        "low_byte_absent_from_address_table": true,
+        "low_variations_checked_per_rom": 768,
+        "full_indirect_alias_analysis": false
+      },
+      "engineering_parameter_id": "iac_pwm_percent"
+    },
+    {
+      "id": "heater_command",
+      "name": "Подогрев лямбды · команда",
+      "indices": [
+        52
+      ],
+      "encoding": "u16_high_only",
+      "display": "raw",
+      "unit": "raw",
+      "format": "F0",
+      "conversion": null,
+      "source_refs": [
+        "control-groups",
+        "control-low-bytes",
+        "lambda-states"
+      ],
+      "research_group": "52",
+      "evidence": {
+        "label": "HO2S preheater PWM command high byte",
+        "source": "bank1 R103:R104",
+        "timer": "01A4",
+        "compare": "01A0 low word at 01A2",
+        "pin": "OP3",
+        "factor": 32,
+        "feedback": "bank1 R101:R102 -> payload35:36",
+        "evidence": "51AD..526C; A55F..A738; B579..B5B7; B99B..B9AB; B2A7 enable R206 bit04; ACA6..AD33 sets DTC521 and clears same enable.",
+        "unknown": "Feedback35:36 engineering units unresolved. Command can stay high with hardware output disabled; it is not heater current."
+      },
+      "open_questions": [
+        "Feedback35:36 engineering units unresolved. Command can stay high with hardware output disabled; it is not heater current.",
+        "Младший байт отсутствует в92-байтном кадре; не дополнять нулём и не брать соседний байт."
+      ],
+      "missing_low_byte": true,
+      "low_byte_index": null,
+      "storage_path": {
+        "id": "heater_command",
+        "index": 52,
+        "name": "Подогрев лямбды",
+        "producer_bank": 1,
+        "producer_word": [
+          "0067",
+          "0068"
+        ],
+        "shared_word": [
+          "043F",
+          "0440"
+        ],
+        "uart_bank": 0,
+        "uart_word": [
+          "007E",
+          "007F"
+        ]
+      },
+      "stream_selection": {
+        "transmitted_address": "007E",
+        "omitted_low_address": "007F",
+        "low_byte_payload_index": null,
+        "checked_roms": [
+          "S103955407B",
+          "S103955412C"
+        ],
+        "tx_table_address": "27F1",
+        "fixed_payload_size": 92,
+        "low_byte_absent_from_address_table": true,
+        "low_variations_checked_per_rom": 768,
+        "full_indirect_alias_analysis": false
+      },
+      "interpretation_limits": [
+        "87 and DTC521 do not prove actual heater current. Command52 is high byte only; hardware output enable can be cleared independently."
+      ]
+    },
+    {
+      "id": "egr_command",
+      "name": "EGR · команда",
+      "indices": [
+        55
+      ],
+      "encoding": "u16_high_only",
+      "display": "raw",
+      "unit": "raw",
+      "format": "F0",
+      "conversion": null,
+      "source_refs": [
+        "control-groups",
+        "control-low-bytes"
+      ],
+      "research_group": "55",
+      "evidence": {
+        "label": "EGR control high byte",
+        "source": "bank1 R105:R106",
+        "timer": "0178",
+        "compare": "0174 low word at 0176",
+        "pin": "OP2",
+        "factor": 61,
+        "evidence": "4FA3..510A; B526..B54B; B2CB enable R207 bit02; ADD8..AE42 clears same enable and sets 0466 mask10 -> DTC235 in both ROM tables.",
+        "association": "EGR converter command; fitment on the vehicle not established.",
+        "slew": {
+          "start_threshold": 384,
+          "stop_threshold": 256,
+          "step": 65535,
+          "off": 0,
+          "calibration_addresses": [
+            "8085",
+            "8083",
+            "8087",
+            "8089"
+          ],
+          "effect": "Generic upward slew limiter exists but step FFFF disables practical limiting in this image; downward steps pass directly."
+        }
+      },
+      "open_questions": [
+        "Физическая шкала не выбрана.",
+        "Младший байт отсутствует в92-байтном кадре; не дополнять нулём и не брать соседний байт."
+      ],
+      "missing_low_byte": true,
+      "low_byte_index": null,
+      "storage_path": {
+        "id": "egr_command",
+        "index": 55,
+        "name": "EGR",
+        "producer_bank": 1,
+        "producer_word": [
+          "0069",
+          "006A"
+        ],
+        "shared_word": [
+          "0436",
+          "0437"
+        ],
+        "uart_bank": 0,
+        "uart_word": [
+          "0080",
+          "0081"
+        ]
+      },
+      "stream_selection": {
+        "transmitted_address": "0080",
+        "omitted_low_address": "0081",
+        "low_byte_payload_index": null,
+        "checked_roms": [
+          "S103955407B",
+          "S103955412C"
+        ],
+        "tx_table_address": "27F1",
+        "fixed_payload_size": 92,
+        "low_byte_absent_from_address_table": true,
+        "low_variations_checked_per_rom": 768,
+        "full_indirect_alias_analysis": false
+      }
+    },
+    {
+      "id": "lambda_regulator",
+      "name": "Регулятор лямбды",
+      "indices": [
+        77,
+        78
+      ],
+      "encoding": "u16_be",
+      "display": "raw",
+      "unit": "raw16",
+      "format": "F0",
+      "conversion": null,
+      "source_refs": [
+        "control-groups"
+      ],
+      "research_group": "77/78",
+      "evidence": {
+        "label": "16-bit lambda regulator accumulator",
+        "formula": "256*b77+b78",
+        "reset": 32768,
+        "limits": [
+          5376,
+          65535
+        ],
+        "limits_rom": [
+          "8093",
+          "8091"
+        ],
+        "producer": "bank0 93BB..945A",
+        "consumer": "bank0 9AFE..9B5C",
+        "distinction": "One word, not two independent sensor signals.",
+        "unknown": "Absolute fuel multiplier/percent cannot yet be derived uniquely because F5 98 semantics and rounding are unresolved."
+      },
+      "open_questions": [
+        "Absolute fuel multiplier/percent cannot yet be derived uniquely because F5 98 semantics and rounding are unresolved."
+      ]
+    },
+    {
+      "id": "additive_adaptation",
+      "name": "Аддитивная адаптация смеси",
+      "indices": [
+        79
+      ],
+      "encoding": "u8",
+      "display": "raw",
+      "unit": "raw",
+      "format": "F0",
+      "conversion": null,
+      "source_refs": [
+        "control-groups"
+      ],
+      "research_group": "79/80",
+      "evidence": {
+        "label": [
+          "additive fuel adaptation",
+          "multiplicative fuel adaptation"
+        ],
+        "centre": 128,
+        "weighting": "128 + sign(raw-128)*floor(abs(raw-128)*weight/128), saturated to 0..255",
+        "maps": [
+          "80C6",
+          "80B5"
+        ],
+        "weighted_addresses": [
+          "0339",
+          "0338"
+        ],
+        "producer": "bank0 9292..92EC",
+        "consumer": [
+          "bank0 9A34..9A58",
+          "bank0 9A08..9A33"
+        ],
+        "distinction": "79 enters additive timing component; 80 scales base fuel component. Do not display both as generic fuel-trim percent.",
+        "correction": "COMPL is two’s complement, not bitwise NOT. No one-count negative-branch dead band.",
+        "unknown": "Conversion of additive trim to milliseconds and multiplicative trim to actual percent still needs F5 98/shift semantics."
+      },
+      "open_questions": [
+        "Conversion of additive trim to milliseconds and multiplicative trim to actual percent still needs F5 98/shift semantics."
+      ]
+    },
+    {
+      "id": "multiplicative_adaptation",
+      "name": "Мультипликативная адаптация смеси",
+      "indices": [
+        80
+      ],
+      "encoding": "u8",
+      "display": "raw",
+      "unit": "raw",
+      "format": "F0",
+      "conversion": null,
+      "source_refs": [
+        "control-groups"
+      ],
+      "research_group": "79/80",
+      "evidence": {
+        "label": [
+          "additive fuel adaptation",
+          "multiplicative fuel adaptation"
+        ],
+        "centre": 128,
+        "weighting": "128 + sign(raw-128)*floor(abs(raw-128)*weight/128), saturated to 0..255",
+        "maps": [
+          "80C6",
+          "80B5"
+        ],
+        "weighted_addresses": [
+          "0339",
+          "0338"
+        ],
+        "producer": "bank0 9292..92EC",
+        "consumer": [
+          "bank0 9A34..9A58",
+          "bank0 9A08..9A33"
+        ],
+        "distinction": "79 enters additive timing component; 80 scales base fuel component. Do not display both as generic fuel-trim percent.",
+        "correction": "COMPL is two’s complement, not bitwise NOT. No one-count negative-branch dead band.",
+        "unknown": "Conversion of additive trim to milliseconds and multiplicative trim to actual percent still needs F5 98/shift semantics."
+      },
+      "open_questions": [
+        "Conversion of additive trim to milliseconds and multiplicative trim to actual percent still needs F5 98/shift semantics."
+      ]
+    },
+    {
+      "id": "field_34",
+      "name": "Давление кондиционера",
+      "indices": [
+        34
+      ],
+      "encoding": "u8",
+      "display": "raw",
+      "unit": "raw",
+      "format": "F0",
+      "conversion": null,
+      "source_refs": [
+        "deep-fields"
+      ],
+      "open_questions": [
+        "Масштаб или значения состояний ещё не установлены."
+      ]
+    },
+    {
+      "id": "field_39",
+      "name": "Скорость",
+      "indices": [
+        39
+      ],
+      "encoding": "u8",
+      "display": "engineering",
+      "unit": "км/ч",
+      "format": "F0",
+      "conversion": {
+        "factor": 1,
+        "offset": 0,
+        "expression": "b39",
+        "status": "confirmed"
+      },
+      "source_refs": [
+        "deep-fields",
+        "road-speed-confirmation"
+      ],
+      "open_questions": [],
+      "substitution_index": -1,
+      "verification": {
+        "status": "confirmed",
+        "method": "vehicle_log_and_user_speedometer_confirmation",
+        "date": "2026-12-11",
+        "session": "044831b4",
+        "reference": "User: approximately50km/h on speedometer; explicitly accepted as confirmed. GPS not recorded."
+      }
+    },
+    {
+      "id": "field_74",
+      "name": "Выученный ноль TPS",
+      "indices": [
+        74
+      ],
+      "encoding": "u8",
+      "display": "raw",
+      "unit": "raw",
+      "format": "F0",
+      "conversion": null,
+      "source_refs": [
+        "deep-fields"
+      ],
+      "open_questions": [
+        "Масштаб или значения состояний ещё не установлены."
+      ]
+    },
+    {
+      "id": "field_81",
+      "name": "Состояние обучения смеси",
+      "indices": [
+        81
+      ],
+      "encoding": "u8",
+      "display": "raw",
+      "unit": "raw",
+      "format": "F0",
+      "conversion": null,
+      "source_refs": [
+        "deep-fields"
+      ],
+      "open_questions": [
+        "Масштаб или значения состояний ещё не установлены."
+      ]
+    },
+    {
+      "id": "field_82",
+      "name": "Выбор карты / режима",
+      "indices": [
+        82
+      ],
+      "encoding": "u8",
+      "display": "raw",
+      "unit": "raw",
+      "format": "F0",
+      "conversion": null,
+      "source_refs": [
+        "deep-fields"
+      ],
+      "open_questions": [
+        "Масштаб или значения состояний ещё не установлены."
+      ]
+    },
+    {
+      "id": "field_83",
+      "name": "Топливная стратегия",
+      "indices": [
+        83
+      ],
+      "encoding": "u8",
+      "display": "raw",
+      "unit": "",
+      "format": "F0",
+      "conversion": null,
+      "source_refs": [
+        "deep-fields",
+        "engine-states"
+      ],
+      "open_questions": [
+        "ROM-derived states not seen in road recording: 2, 3, 7, 8"
+      ],
+      "value_labels": {
+        "0": "ожидание запуска",
+        "1": "пусковая подача",
+        "2": "переход после запуска",
+        "3": "завершение пускового режима",
+        "4": "обычная работа",
+        "5": "отключение подачи при сбросе газа",
+        "6": "восстановление подачи",
+        "7": "восстановление после ограничения",
+        "8": "ограничение оборотов"
+      },
+      "display_group": "engine_state",
+      "interpretation_limits": [
+        "88=6 also occurs while moving: idle-control mode is not vehicle stationary.",
+        "83=5 / 84=6 / 88=5 do not alone prove zero injection: progressive cut preserves pulses before zero.",
+        "States 83=2,3,7,8;84=2,4;88=4 are ROM-derived, not observed in this road recording."
+      ]
+    },
+    {
+      "id": "field_84",
+      "name": "Подача топлива",
+      "indices": [
+        84
+      ],
+      "encoding": "u8",
+      "display": "raw",
+      "unit": "",
+      "format": "F0",
+      "conversion": null,
+      "source_refs": [
+        "deep-fields",
+        "engine-states"
+      ],
+      "open_questions": [
+        "ROM-derived states not seen in road recording: 2, 4"
+      ],
+      "value_labels": {
+        "0": "ожидание запуска",
+        "1": "пусковой впрыск",
+        "2": "переход после запуска",
+        "3": "обычный впрыск",
+        "4": "впрыск отключён",
+        "5": "возобновление впрыска",
+        "6": "поэтапное отключение впрыска"
+      },
+      "display_group": "engine_state",
+      "interpretation_limits": [
+        "88=6 also occurs while moving: idle-control mode is not vehicle stationary.",
+        "83=5 / 84=6 / 88=5 do not alone prove zero injection: progressive cut preserves pulses before zero.",
+        "States 83=2,3,7,8;84=2,4;88=4 are ROM-derived, not observed in this road recording."
+      ]
+    },
+    {
+      "id": "field_86",
+      "name": "Код внутреннего состояния",
+      "indices": [
+        86
+      ],
+      "encoding": "u8",
+      "display": "raw",
+      "unit": "raw",
+      "format": "F0",
+      "conversion": null,
+      "source_refs": [
+        "deep-fields"
+      ],
+      "open_questions": [
+        "Масштаб или значения состояний ещё не установлены."
+      ]
+    },
+    {
+      "id": "field_87",
+      "name": "Лямбда-регулирование",
+      "indices": [
+        87
+      ],
+      "encoding": "u8",
+      "display": "raw",
+      "unit": "",
+      "format": "F0",
+      "conversion": null,
+      "source_refs": [
+        "deep-fields",
+        "lambda-states"
+      ],
+      "open_questions": [
+        "87=8 has several entries (regulator-limit timers or heater521), not a unique code521 indicator.",
+        "87=0 also occurs before start or for other blocking faults, not a unique code212 indicator.",
+        "No condition212 in road data is not proof of a healthy sensor: the212 test is gated by enabled regulation.",
+        "ROM admission to5 checks0313.mask40; byte54 never captured withmask40 in either recording. Exact admission timing/vehicle variant unresolved; do not synthesize this flag.",
+        "35/36 engineering units and full16-bit command52 remain unknown; no amperes, ohms or PWM percentages assigned.",
+        "States2,3,6,7,9,10 derived fromROM paths, not observed in these two recordings.",
+        "State names are working interpretations; same state writes verified in407B/412C, full ECU ROM identity not established."
+      ],
+      "value_labels": {
+        "0": "регулирование выключено",
+        "1": "ожидание прогрева и разрешения",
+        "2": "полная нагрузка до регулирования",
+        "3": "полная нагрузка после регулирования",
+        "4": "полная нагрузка из резервного режима",
+        "5": "регулирование по лямбде",
+        "6": "пауза при малой нагрузке",
+        "7": "пауза при отсечке топлива",
+        "8": "резервный режим без лямбда-коррекции",
+        "9": "задержка после отсечки",
+        "10": "пауза при высоких оборотах"
+      },
+      "display_group": "engine_state",
+      "relationships": {
+        "212": "bank0 A9E1 requires BOTH stored0464.mask20 and condition046C.mask20 to reset87=0 and77:78=8000. 2EC3 monitors212 only while030F.mask08 is set.",
+        "521": "bank1 ACA6..AD33 tests heater output, sets046F.mask10 and after qualification0467.mask10; can clear hardware enable R206.mask04. bank0 ADCD checks046F.mask10 during state5 and enters87=8.",
+        "35_36": "single BE16 control-feedback word, bank1 R101:R102 through043C:043D to bank0 R124:R125; physical units not established",
+        "52": "HIGH byte only of heater command, not heater current or proof of output enable; low007F absent",
+        "full_load": "87=2/3/4 sets030F.mask02, transferred via042B to bank1 0312.mask02; A565..A575 can set heater command0000 when0460.mask80 is clear",
+        "8": "fallback retained after condition521 clears; only full-load excursion to4 and return8 in dispatcher, no ordinary return to5",
+        "5": "closed-loop path93BB changes77:78 usinglambda comparator47.mask08; does not imply good lambda signal"
+      }
+    },
+    {
+      "id": "field_88",
+      "name": "Режим двигателя",
+      "indices": [
+        88
+      ],
+      "encoding": "u8",
+      "display": "raw",
+      "unit": "",
+      "format": "F0",
+      "conversion": null,
+      "source_refs": [
+        "deep-fields",
+        "engine-states"
+      ],
+      "open_questions": [
+        "ROM-derived states not seen in road recording: 4"
+      ],
+      "value_labels": {
+        "0": "ожидание запуска",
+        "1": "запуск",
+        "2": "задержка перед отсечкой",
+        "3": "работа с открытым дросселем",
+        "4": "ограничение оборотов",
+        "5": "сброс газа / отсечка",
+        "6": "регулирование холостого хода"
+      },
+      "display_group": "engine_state",
+      "interpretation_limits": [
+        "88=6 also occurs while moving: idle-control mode is not vehicle stationary.",
+        "83=5 / 84=6 / 88=5 do not alone prove zero injection: progressive cut preserves pulses before zero.",
+        "States 83=2,3,7,8;84=2,4;88=4 are ROM-derived, not observed in this road recording."
+      ]
+    },
+    {
+      "id": "field_89",
+      "name": "Состояние стартового обогащения",
+      "indices": [
+        89
+      ],
+      "encoding": "u8",
+      "display": "raw",
+      "unit": "raw",
+      "format": "F0",
+      "conversion": null,
+      "source_refs": [
+        "deep-fields"
+      ],
+      "open_questions": [
+        "Масштаб или значения состояний ещё не установлены."
+      ]
+    },
+    {
+      "id": "field_91",
+      "name": "Код внутреннего состояния",
+      "indices": [
+        91
+      ],
+      "encoding": "u8",
+      "display": "raw",
+      "unit": "raw",
+      "format": "F0",
+      "conversion": null,
+      "source_refs": [
+        "deep-fields"
+      ],
+      "open_questions": [
+        "Масштаб или значения состояний ещё не установлены."
+      ]
+    },
+    {
+      "id": "fan_commands",
+      "name": "Вентилятор · команды",
+      "indices": [
+        53
+      ],
+      "encoding": "u8",
+      "display": "raw",
+      "unit": "",
+      "format": "F0",
+      "conversion": null,
+      "substitution_index": -1,
+      "source_refs": [
+        "fan-fields"
+      ],
+      "bit_labels": [
+        {
+          "mask": 1,
+          "name": "малая"
+        },
+        {
+          "mask": 2,
+          "name": "высокая"
+        }
+      ]
+    },
+    {
+      "id": "fan_summary",
+      "name": "Вентилятор · сводный запрос",
+      "indices": [
+        54
+      ],
+      "encoding": "u8",
+      "display": "raw",
+      "unit": "",
+      "format": "F0",
+      "conversion": null,
+      "substitution_index": -1,
+      "source_refs": [
+        "fan-fields"
+      ],
+      "bit_labels": [
+        {
+          "mask": 1,
+          "name": "запрос"
+        }
+      ]
+    },
+    {
+      "id": "fan_state",
+      "name": "Вентилятор · состояние",
+      "indices": [
+        90
+      ],
+      "encoding": "u8",
+      "display": "raw",
+      "unit": "",
+      "format": "F0",
+      "conversion": null,
+      "substitution_index": -1,
+      "source_refs": [
+        "fan-fields"
+      ],
+      "value_labels": {
+        "1": "ожидание",
+        "2": "малая скорость",
+        "4": "высокая скорость"
+      }
+    },
+    {
+      "id": "throttle_load_flags",
+      "name": "Дроссель / нагрузка",
+      "indices": [
+        47
+      ],
+      "encoding": "u8",
+      "display": "raw",
+      "display_group": "engine_state",
+      "unit": "",
+      "format": "F0",
+      "conversion": null,
+      "source_refs": [
+        "engine-states"
+      ],
+      "bit_labels": [
+        {
+          "mask": 1,
+          "name": "закрытый дроссель",
+          "on": "дроссель закрыт",
+          "off": "дроссель открыт"
+        },
+        {
+          "mask": 2,
+          "name": "полная нагрузка",
+          "on": "полная нагрузка",
+          "off": "обычная нагрузка"
+        }
+      ],
+      "interpretation_limits": [
+        "Closed flag has hysteresis and MAP/RPM fallback when TPS faults are present; not a physical throttle switch."
+      ]
+    },
+    {
+      "id": "service_inputs_a",
+      "name": "Служебные входы A",
+      "indices": [
+        40
+      ],
+      "encoding": "u8",
+      "display": "raw",
+      "unit": "raw",
+      "format": "F0",
+      "conversion": null,
+      "source_refs": [
+        "discrete-inputs"
+      ],
+      "interpretation_limits": [
+        "Both downloaded ROMs mask40/41 to zero,44 to80,45 to06; saved vehicle frames contradict these masks. Exact vehicle firmware identity is NOT verified.",
+        "Possible variant masks, other indirect writes or a different active snapshot path. Source tracing in downloaded ROMs alone does not prove vehicle bit mappings.",
+        "45.mask08 is inferred from motion correlation and paired41.mask02; another motion-related signal remains an alternative.",
+        "Base TI manual does not document this derivative peripheral layout: do not assign generic GPIO/pin functions from P69/P6A addresses.",
+        "Frames every roughly0.38s undersample pulse inputs. Levels are not movement/health flags, and edge counts cannot recover RPM/speed/frequency.",
+        "Paired snapshots are not bit-identical or necessarily simultaneous. Do not merge40/41 or44/45 into words or deduplicate41/45.",
+        "No clutch, brake, AC or automatic-transmission assignment is established. External ignition request source remains unspecified.",
+        "No new car measurements were performed; this is ROM analysis and replay of two saved recordings."
+      ],
+      "interpretation_basis": {
+        "40": "Startup/service flags; individual functions unknown. Sequence occurs before engine start in stationary recording."
+      },
+      "open_questions": [
+        "Meaning of startup bits0/1/2 and constant bits3..7.",
+        "Reconcile the downloaded ROM snapshot masks with this vehicle."
+      ],
+      "integration_status": "included_in_1.4.0"
+    },
+    {
+      "id": "pulse_inputs_a",
+      "name": "Импульсные входы A",
+      "indices": [
+        41
+      ],
+      "encoding": "u8",
+      "display": "raw",
+      "unit": "raw",
+      "format": "F0",
+      "conversion": null,
+      "source_refs": [
+        "discrete-inputs"
+      ],
+      "interpretation_limits": [
+        "Both downloaded ROMs mask40/41 to zero,44 to80,45 to06; saved vehicle frames contradict these masks. Exact vehicle firmware identity is NOT verified.",
+        "Possible variant masks, other indirect writes or a different active snapshot path. Source tracing in downloaded ROMs alone does not prove vehicle bit mappings.",
+        "45.mask08 is inferred from motion correlation and paired41.mask02; another motion-related signal remains an alternative.",
+        "Base TI manual does not document this derivative peripheral layout: do not assign generic GPIO/pin functions from P69/P6A addresses.",
+        "Frames every roughly0.38s undersample pulse inputs. Levels are not movement/health flags, and edge counts cannot recover RPM/speed/frequency.",
+        "Paired snapshots are not bit-identical or necessarily simultaneous. Do not merge40/41 or44/45 into words or deduplicate41/45.",
+        "No clutch, brake, AC or automatic-transmission assignment is established. External ignition request source remains unspecified.",
+        "No new car measurements were performed; this is ROM analysis and replay of two saved recordings."
+      ],
+      "interpretation_basis": {
+        "41.02": "Vehicle-speed pulse level; bank0 3DD1 tests P6A.02 before interval capture/averaging. Corroborated by both recordings.",
+        "41.08": "Engine phase/cam pulse level; bank0 3929/3A27/3A43 selects phase alignment and PACT offsets using P6A.08."
+      },
+      "open_questions": [
+        "Meaning of bit4 (engine-associated activity) and constant bits0/2/5/6/7.",
+        "Reconcile the downloaded ROM snapshot masks with this vehicle."
+      ],
+      "integration_status": "included_in_1.4.0",
+      "bit_labels": [
+        {
+          "mask": 2,
+          "name": "Импульс скорости A",
+          "on": "скорость A: уровень 1",
+          "off": "скорость A: уровень 0"
+        },
+        {
+          "mask": 8,
+          "name": "ДПРВ A",
+          "on": "ДПРВ A: уровень 1",
+          "off": "ДПРВ A: уровень 0"
+        }
+      ]
+    },
+    {
+      "id": "service_inputs_b",
+      "name": "Служебные входы B",
+      "indices": [
+        44
+      ],
+      "encoding": "u8",
+      "display": "raw",
+      "unit": "raw",
+      "format": "F0",
+      "conversion": null,
+      "source_refs": [
+        "discrete-inputs"
+      ],
+      "interpretation_limits": [
+        "Both downloaded ROMs mask40/41 to zero,44 to80,45 to06; saved vehicle frames contradict these masks. Exact vehicle firmware identity is NOT verified.",
+        "Possible variant masks, other indirect writes or a different active snapshot path. Source tracing in downloaded ROMs alone does not prove vehicle bit mappings.",
+        "45.mask08 is inferred from motion correlation and paired41.mask02; another motion-related signal remains an alternative.",
+        "Base TI manual does not document this derivative peripheral layout: do not assign generic GPIO/pin functions from P69/P6A addresses.",
+        "Frames every roughly0.38s undersample pulse inputs. Levels are not movement/health flags, and edge counts cannot recover RPM/speed/frequency.",
+        "Paired snapshots are not bit-identical or necessarily simultaneous. Do not merge40/41 or44/45 into words or deduplicate41/45.",
+        "No clutch, brake, AC or automatic-transmission assignment is established. External ignition request source remains unspecified.",
+        "No new car measurements were performed; this is ROM analysis and replay of two saved recordings."
+      ],
+      "interpretation_basis": {
+        "44.80": "Pulse-diagnostic input, inverted P69.80. bank1 41FE/41B5 and pulse state machine3DDD/3E25; not an engine fault flag."
+      },
+      "open_questions": [
+        "Meaning of startup bits0..4 and constant bits5/6.",
+        "Reconcile the downloaded ROM snapshot masks with this vehicle."
+      ],
+      "integration_status": "included_in_1.4.0",
+      "bit_labels": [
+        {
+          "mask": 128,
+          "name": "Вход импульсной диагностики",
+          "on": "диагностический вход активен",
+          "off": "диагностический вход неактивен"
+        }
+      ]
+    },
+    {
+      "id": "pulse_inputs_b",
+      "name": "Импульсные входы B / запрос УОЗ",
+      "indices": [
+        45
+      ],
+      "encoding": "u8",
+      "display": "raw",
+      "unit": "raw",
+      "format": "F0",
+      "conversion": null,
+      "source_refs": [
+        "discrete-inputs"
+      ],
+      "interpretation_limits": [
+        "Both downloaded ROMs mask40/41 to zero,44 to80,45 to06; saved vehicle frames contradict these masks. Exact vehicle firmware identity is NOT verified.",
+        "Possible variant masks, other indirect writes or a different active snapshot path. Source tracing in downloaded ROMs alone does not prove vehicle bit mappings.",
+        "45.mask08 is inferred from motion correlation and paired41.mask02; another motion-related signal remains an alternative.",
+        "Base TI manual does not document this derivative peripheral layout: do not assign generic GPIO/pin functions from P69/P6A addresses.",
+        "Frames every roughly0.38s undersample pulse inputs. Levels are not movement/health flags, and edge counts cannot recover RPM/speed/frequency.",
+        "Paired snapshots are not bit-identical or necessarily simultaneous. Do not merge40/41 or44/45 into words or deduplicate41/45.",
+        "No clutch, brake, AC or automatic-transmission assignment is established. External ignition request source remains unspecified.",
+        "No new car measurements were performed; this is ROM analysis and replay of two saved recordings."
+      ],
+      "interpretation_basis": {
+        "45.01": "Cam pulse level; bank1 5144/517B test P6A.01 and call4CD1 for diagnostic314 (mask40 in row1).",
+        "45.02_04": "Two active-low external ignition-correction requests; selector at044D, maps8A8C/8A9E/8AB0 ->0347 ->ignition sum2979. Supplier of request not identified.",
+        "45.08": "Second motion-associated pulse level, interpreted as speed input B from recordings; exact firmware consumer untraced."
+      },
+      "open_questions": [
+        "Meaning of bits4/5 (engine-associated activity) and constant bits6/7.",
+        "Reconcile the downloaded ROM snapshot masks with this vehicle."
+      ],
+      "integration_status": "included_in_1.4.0",
+      "bit_labels": [
+        {
+          "mask": 1,
+          "name": "ДПРВ B",
+          "on": "ДПРВ B: уровень 1",
+          "off": "ДПРВ B: уровень 0"
+        },
+        {
+          "mask": 2,
+          "name": "Внешний запрос коррекции УОЗ A",
+          "on": "запрос УОЗ A отсутствует",
+          "off": "запрос УОЗ A активен"
+        },
+        {
+          "mask": 4,
+          "name": "Внешний запрос коррекции УОЗ B",
+          "on": "запрос УОЗ B отсутствует",
+          "off": "запрос УОЗ B активен"
+        },
+        {
+          "mask": 8,
+          "name": "Импульс скорости B",
+          "on": "скорость B: уровень 1",
+          "off": "скорость B: уровень 0"
+        }
+      ],
+      "derived_request_selector": {
+        "expression": "((b45 & 2) == 0 ? 1 : 0) + ((b45 & 4) == 0 ? 2 : 0)",
+        "meaning": "External ignition correction request selector, not an angle",
+        "observed": {
+          "044831b4": {
+            "0": 5345
+          },
+          "52388b5a": {
+            "0": 943
+          }
+        }
+      }
+    },
+    {
+      "id": "iac_pwm_percent",
+      "name": "Клапан ХХ · ШИМ-команда",
+      "indices": [
+        51
+      ],
+      "encoding": "u8",
+      "display": "engineering",
+      "unit": "%",
+      "format": "F1",
+      "substitution_index": 51,
+      "conversion": {
+        "factor": 0.39032006245121,
+        "offset": 0,
+        "expression": "b51*1000/2562",
+        "status": "working"
+      },
+      "source_refs": [
+        "idle-control"
+      ],
+      "source_parameter_id": "iac_command",
+      "input_basis": "transmitted_high_byte_only",
+      "interpretation_limits": [
+        "Normalized PWM command, not valve position, flow or current. Missing low byte is not reconstructed. Quantization bound0.391percentage points under working timer/multiply model.",
+        "Electrical enable is independent of command."
+      ]
+    },
+    {
+      "id": "external_inputs",
+      "name": "Внешние входы двигателя",
+      "indices": [
+        46
+      ],
+      "encoding": "u8",
+      "display": "raw",
+      "unit": "raw",
+      "format": "F0",
+      "conversion": null,
+      "source_refs": [
+        "aux-idle"
+      ],
+      "bit_labels": [
+        {
+          "mask": 1,
+          "name": "Зажигание",
+          "on": "Зажигание: ВКЛ",
+          "off": "Зажигание: ВЫКЛ"
+        },
+        {
+          "mask": 2,
+          "name": "Внешний вход 1",
+          "on": "Внешний вход 1: 1",
+          "off": "Внешний вход 1: 0"
+        },
+        {
+          "mask": 4,
+          "name": "Запрос кондиционера",
+          "on": "Запрос кондиционера: есть",
+          "off": "Запрос кондиционера: нет"
+        },
+        {
+          "mask": 8,
+          "name": "Внешний вход 3",
+          "on": "Внешний вход 3: 1",
+          "off": "Внешний вход 3: 0"
+        }
+      ],
+      "evidence": {
+        "name": "Внешние входы двигателя",
+        "type": "independent bitfield; not a sensor scalar",
+        "path": "bank1 ADC channels0..3 viaP70/P72 -> compare thresholds -> bitsR203(407B)/R209(412C) ->0448 ->bank0 00E7 ->46",
+        "working_bits": {
+          "01": {
+            "name": "Зажигание",
+            "on": "ВКЛ",
+            "off": "ВЫКЛ",
+            "basis": "High ADC0 threshold240; gates startup/after-start/learning and normal vs after-run cooling paths; remains1 with engine stopped and running.",
+            "limit": "Key-off edge absent from complete frames; physical ECU pin not mapped."
+          },
+          "02": {
+            "name": "Внешний вход 1",
+            "basis": "Inverted ADC1 comparator; chooses idle minima together with030F.bit01; transition correction033D. Physical switch unknown."
+          },
+          "04": {
+            "name": "Запрос кондиционера",
+            "on": "есть",
+            "off": "нет",
+            "basis": "Selects idle target minimum and407B cooling branches with AC pressure0065, speed0077 and delay0368.",
+            "limit": "Working functional assignment; no controlled AC toggle recording. Not compressor relay feedback."
+          },
+          "08": {
+            "name": "Внешний вход 3",
+            "basis": "ADC3; rising edge creates decaying correction033C at92ED..934E. Disabled bymask07 in412C.",
+            "alternatives": [
+              "power-steering/additional-load switch",
+              "another vehicle-option input"
+            ]
+          }
+        },
+        "limitations": [
+          "No assignment of02 to clutch/brake/gearbox without evidence.",
+          "All recordings show01, so individual switch assignments are ROM-based, not vehicle toggle tests.",
+          "Do not convert four thresholded bits into measured volts; analog readings are absent."
+        ]
+      },
+      "integration_status": "research_only_pending_next_release"
+    },
+    {
+      "id": "idle_adaptation",
+      "name": "Коррекция адаптации ХХ",
+      "indices": [
+        75,
+        76
+      ],
+      "encoding": "s16_be",
+      "display": "raw",
+      "unit": "отсчёты команды",
+      "format": "F0",
+      "conversion": null,
+      "raw_expression": "u=256*b75+b76; u<32768 ? u : u-65536",
+      "source_refs": [
+        "aux-idle"
+      ],
+      "evidence": {
+        "name": "Коррекция адаптации ХХ",
+        "indices": [
+          75,
+          76
+        ],
+        "encoding": "s16_be",
+        "formula": "u=256*b75+b76; value=u if u<32768 else u-65536",
+        "unit": "internal signed command counts",
+        "path": "bank1 0203(high):0204(low) ->shared0441:0442 ->bank0 0308:0309 ->75:76",
+        "basis": [
+          "8F7A adapts signed word from difference target83A3 minus0511; clamps to83A5..83A8.",
+          "98FE..9985 state machine/0320 timer and9C75/9CC0 gates update; not an instantaneous sensor.",
+          "95xx adds/subtracts signed value;964A..965E sign-extends into idle command summation054D:054E.",
+          "8FED..9004 writes both bytes with0200 checksum maintenance via32B0.",
+          "B6A3 clears both on adaptive initialization;B8F4 tracks signed extrema throughA979.",
+          "Same structure/order/sign/min/max in412C."
+        ],
+        "observed": 6144,
+        "observed_hex": "1800",
+        "rom_range": [
+          -4096,
+          6144
+        ],
+        "meaning": "Additive learned offset in idle-valve control before downstream electrical-feedback/PWM stage.",
+        "limits": [
+          "+6144 equals upper calibration limit in both downloaded ROMs; exact vehicle ROM identity is unverified.",
+          "No % valve opening, airflow, rpm or mA scale established. Do not reuse51 PWM conversion upstream.",
+          "Constant value does not show when learning occurred or prove a valve/air leak fault.",
+          "No decoded new DTC inferred from clamp or from unnamed row5.mask80 condition.",
+          "Persistence across ignition/battery disconnection not independently established; backed/adaptive RAM is not proof of EEPROM."
+        ]
+      }
+    }
+  ],
+  "dtc": [
+    {
+      "stored_index": 56,
+      "condition_index": 64,
+      "mask": 1,
+      "code": 112
+    },
+    {
+      "stored_index": 56,
+      "condition_index": 64,
+      "mask": 2,
+      "code": 121
+    },
+    {
+      "stored_index": 56,
+      "condition_index": 64,
+      "mask": 4,
+      "code": 122
+    },
+    {
+      "stored_index": 56,
+      "condition_index": 64,
+      "mask": 8,
+      "code": 123
+    },
+    {
+      "stored_index": 56,
+      "condition_index": 64,
+      "mask": 16,
+      "code": 513
+    },
+    {
+      "stored_index": 56,
+      "condition_index": 64,
+      "mask": 32,
+      "code": 212
+    },
+    {
+      "stored_index": 56,
+      "condition_index": 64,
+      "mask": 64,
+      "code": 113
+    },
+    {
+      "stored_index": 57,
+      "condition_index": 65,
+      "mask": 1,
+      "code": 115
+    },
+    {
+      "stored_index": 57,
+      "condition_index": 65,
+      "mask": 2,
+      "code": 125
+    },
+    {
+      "stored_index": 57,
+      "condition_index": 65,
+      "mask": 16,
+      "code": 135
+    },
+    {
+      "stored_index": 57,
+      "condition_index": 65,
+      "mask": 4,
+      "code": 145
+    },
+    {
+      "stored_index": 57,
+      "condition_index": 65,
+      "mask": 8,
+      "code": 155
+    },
+    {
+      "stored_index": 57,
+      "condition_index": 65,
+      "mask": 32,
+      "code": 243
+    },
+    {
+      "stored_index": 57,
+      "condition_index": 65,
+      "mask": 64,
+      "code": 314
+    },
+    {
+      "stored_index": 57,
+      "condition_index": 65,
+      "mask": 128,
+      "code": 143
+    },
+    {
+      "stored_index": 58,
+      "condition_index": 66,
+      "mask": 1,
+      "code": 433
+    },
+    {
+      "stored_index": 58,
+      "condition_index": 66,
+      "mask": 16,
+      "code": 235
+    },
+    {
+      "stored_index": 58,
+      "condition_index": 66,
+      "mask": 64,
+      "code": 442
+    },
+    {
+      "stored_index": 58,
+      "condition_index": 66,
+      "mask": 128,
+      "code": 152
+    },
+    {
+      "stored_index": 59,
+      "condition_index": 67,
+      "mask": 16,
+      "code": 521
+    },
+    {
+      "stored_index": 60,
+      "condition_index": 68,
+      "mask": 2,
+      "code": 231
+    },
+    {
+      "stored_index": 60,
+      "condition_index": 68,
+      "mask": 64,
+      "code": 225
+    },
+    {
+      "stored_index": 61,
+      "condition_index": 69,
+      "mask": 1,
+      "code": 432
+    },
+    {
+      "stored_index": 61,
+      "condition_index": 69,
+      "mask": 2,
+      "code": 131
+    },
+    {
+      "stored_index": 61,
+      "condition_index": 69,
+      "mask": 4,
+      "code": 132
+    },
+    {
+      "stored_index": 61,
+      "condition_index": 69,
+      "mask": 8,
+      "code": 221
+    },
+    {
+      "stored_index": 61,
+      "condition_index": 69,
+      "mask": 64,
+      "code": 223
+    },
+    {
+      "stored_index": 62,
+      "condition_index": 70,
+      "mask": 2,
+      "code": 222
+    },
+    {
+      "stored_index": 62,
+      "condition_index": 70,
+      "mask": 4,
+      "code": 343
+    },
+    {
+      "stored_index": 62,
+      "condition_index": 70,
+      "mask": 16,
+      "code": 342
+    },
+    {
+      "stored_index": 62,
+      "condition_index": 70,
+      "mask": 64,
+      "code": 514
+    },
+    {
+      "stored_index": 62,
+      "condition_index": 70,
+      "mask": 128,
+      "code": 515
+    },
+    {
+      "stored_index": 63,
+      "condition_index": 71,
+      "mask": 1,
+      "code": 524
+    },
+    {
+      "stored_index": 63,
+      "condition_index": 71,
+      "mask": 2,
+      "code": 323
+    },
+    {
+      "stored_index": 63,
+      "condition_index": 71,
+      "mask": 32,
+      "code": 144
+    }
+  ],
+  "substitutions": [
+    {
+      "index": 30,
+      "stored": 56,
+      "condition": 64,
+      "mask": 8
+    },
+    {
+      "index": 31,
+      "stored": 56,
+      "condition": 64,
+      "mask": 4
+    },
+    {
+      "index": 32,
+      "stored": 57,
+      "condition": 65,
+      "mask": 32
+    }
+  ],
+  "constants": {
+    "lambda_threshold": 158,
+    "tps_fallback": 199
+  },
+  "changes": [
+    {
+      "revision": "1.0.0",
+      "date": "2026-12-09",
+      "description": "Единый профиль92 байтов; перенесены формулы1.2.1 и разбор51/52/55,35/36,42/43,77–80. Составные значения описаны отдельно."
+    },
+    {
+      "revision": "1.0.1",
+      "date": "2026-12-09",
+      "description": "Найдены и проверены младшие байты51/52/55:bank0 030B/007F/0081. Их пути через shared RAM сохранены. В фиксированном92-байтном потоке407B/412C отсутствуют; значения не восстанавливаются и не подставляются. Формулы/группировка не изменены."
+    },
+    {
+      "revision": "1.0.2",
+      "date": "2026-12-11",
+      "description": "Скорость подтверждена пользователем по поездке044831b4: b39 = км/ч. Перенесена из RAW в физические параметры; исходный байт сохраняется."
+    },
+    {
+      "revision": "1.0.3",
+      "date": "2026-12-11",
+      "description": "53: команды малой/высокой скорости,54: сводный запрос и MIL,90: состояние охлаждения. Рабочие состояния1/2 по поездке044831b4 и варианту412C; отличие407B сохранено. Все байты раздельно, RAW сохраняется."
+    },
+    {
+      "revision": "1.0.4",
+      "date": "2026-12-11",
+      "description": "Расшифрованы биты47 (закрытый дроссель, полная нагрузка), состояния83/84 (пуск, обычная подача, отключение и восстановление впрыска),88 (ХХ, нагрузка, задержка, сброс, ограничение). Сопоставлены407B/412C и5345 кадров поездки. Поэтапное отключение не приравнивается к нулевой длительности. Байты остаются раздельными, RAW сохраняется."
+    },
+    {
+      "revision": "1.0.5",
+      "date": "2026-12-11",
+      "description": "Расшифрованы состояния87: ожидание,регулирование по лямбде,полная нагрузка,паузы,резервный режим. Прослежены блокировка по212,вход в8 по условию521,контроль35/36 икоманда52. Сохранённая ошибка отделена от текущего флага;87=8 не приравнен автоматически к521,52=255 не считается доказательством работы нагревателя. Масштабы35/36 и52 не изменены."
+    },
+    {
+      "revision": "1.0.6",
+      "date": "2026-12-11",
+      "description": "42/43: нормализованные уровни внутренних каналов0/4, отдельно от детектора и накопителей отката. По407B/412C прослежены051A/0206→0509/050A→050B/050C→вычитание из карты→R99→50. Исправлено название50: расчётный УОЗ с коррекциями в обычном режиме, а не базовая карта. Формула signed8 сохранена. Поездка−4..24°, уровни42/43 до38/15; не превращать уровни в градусы или факт детонации. RAW сохранены."
+    },
+    {
+      "revision": "1.0.7",
+      "date": "2026-12-11",
+      "description": "Исследование51/73 без выпуска:73 прослежен от температурной таблицы и минимальных заданий к контуру ХХ;5343/5345кадров совпадают с таблицей407B/412C,рабочая шкала8об/мин сохранена. Для51 принята к общему внедрению ШИМ-команда b51*1000/2562%;период PACT=2560+2,недостающий младший байт даёт менее0.4п.п. по рабочей модели. Это не положение клапана/расход/ток. Сборка1.3.6 и её профиль1.0.6 не менялись;pending_conversion пока не используется приложением."
+    },
+    {
+      "revision": "1.0.8",
+      "date": "2026-12-11",
+      "description": "Исследование40/41/44/45: отдельные наборы входных битов. Рабочие подписи скорости41.02/45.08, фазы/ДПРВ41.08/45.01, импульсной диагностики44.80 и активных нулём запросов коррекции УОЗ45.02/04. Значения стартовых флагов40 и младших44 ещё не установлены. Маски обоих ROM противоречат части битов машины; ограничение и альтернативы сохранены. Никаких16-битных объединений. Добавлены4 RAW-параметра к общему внедрению; программа1.3.6 и встроенный профиль1.0.6 не обновлялись."
+    },
+    {
+      "revision": "1.0.9",
+      "date": "2026-12-11",
+      "description": "Общее внедрение в1.4.0: ШИМ клапанаХХ b51*1000/2562% добавлен отдельным параметром без изменения RAW51 и без восстановления младшего байта. Встроены исследования51/73 и40/41/44/45; прежние инженерные индексы сохранены, новый параметр добавлен в конец."
+    },
+    {
+      "revision": "1.0.10",
+      "date": "2026-12-11",
+      "description": "Без выпуска:46 — пороговые внешние входы; рабочие подписи зажигания01 и запроса кондиционера04, физические02/08 пока не определены.75/76 объединены в знаковую16-битную коррекцию адаптации ХХ; во всех6288кадрах +6144, равняется верхнему пределу обоих ROM. s16_be вынесен в pending_parameters до общего внедрения.85 — рабочая трактовка резервного поля, сохраняется RAW и ограничение по косвенным записям.24якоря/796инструкций проверены по бинарнымROM. EXE/ZIP1.4.0 и встроенный1.0.9 не менялись."
+    },
+    {
+      "date": "2026-12-11",
+      "revision": "1.0.11",
+      "change": "Integrated signed big-endian idle adaptation75/76 and pending external-input labels for release2.0.0; no new physical-unit conversion."
+    }
+  ],
+  "pending_parameters": []
+}
